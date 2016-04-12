@@ -234,7 +234,7 @@
 * 	She's a friend of mine
 * 	why aren't you still performing?
 * 	he never stop giving: ko ngung cong hien
-* 	He's cool off
+* 	He's cool off: la.nh lu\ng
 * 	Thank for being so thoughtful: cam on da chu dao
 * 	I'm going to be close to famous person
 * 	how dead this place is without you

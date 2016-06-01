@@ -1,4 +1,5 @@
 
+24,25,26,17
 
 ===========================================================
 				#POSITIVE
@@ -389,6 +390,7 @@ spray
 		bình xit hoi cay
 comfort  ['kʌmfət]
 	sự an ủi
+	
 broom /bru:m/
 	cái chổi
 	broomstick  ['bruːmstɪk / 'brʊmstɪk]: cán choi
@@ -398,12 +400,14 @@ to sleep over:
 to shove  [ʃʌv]
 	để nhét	
 	to shove your magazines through my mail slot
+	
 winking /'wi ki /
 	sự lấp lánh, sự nhấp nháy
 	winking Santa
 to get away: to escape
 	do you let him get away with that:
 		de anh ay di ra voi nhung cau noi do a	
+		
 to pelt /pelt/ (adj)
 	ném loạn xạ vào
 	to start pelting it with eggs
@@ -582,18 +586,31 @@ to go by
 to fetch
 	tìm về, đem về
 	fetch me some peanut butter
+	
 to ride off  
 	ride away on a horse, for example
 	Luanm rode off in my limo
 
+You only use violence as a last resort.
+	as a last resort : used for saying that you will do something only after trying everything else to solve a problem
 
-
+Roxy was arm wrestling the principal and accidentally snapped his wrist like a twig
+snap: gãy tách
+twig: cành con
 
 
 
 ===========================================================
 					#NEGATIVE
 ===========================================================
+
+Well, thank goodness that's over
+
+all up in my grill
+	therefore, it can also be used describing someone who is excessively annoying and bothering you.
+	That ho was all up in my grill. Tell him to get his nasty, annoying self outta my face.
+	Now, get all up in my grill.
+
 And I own it
 	do la viec cua toi	
 to fix someone's wagon

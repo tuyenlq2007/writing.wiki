@@ -1,9 +1,6 @@
 english-guide
 
-https://www.eslpod.com/website/show_all.php?cat_id=-9741&Submit=Go
-http://www.eslpod.com/website/show_podcast.php?issue_id=10082404#
-https://www.eslpod.com/website/show_podcast.php?issue_id=18533954#
-
+cucumber features/fruit_list.feature --format html --out reports.html
 
 https://www.google.com/#q=podcast+transcript+english
 http://amateurtraveler.com/tag/podcast-transcript/
@@ -19,9 +16,198 @@ http://it-ebooks.info/book/3121/
 
 https://books.google.com.vn/books?id=ryVM-XTNiI0C&pg=PA373&lpg=PA373&dq=%22experiences+of+test+automation%22+pdf&source=bl&ots=UIo7tRrlhs&sig=2i6JaC3m7QFT2VIYrHeMuF9hrJA&hl=vi&sa=X&redir_esc=y#v=onepage&q&f=false
 
+##########################################################################
 ============= #NORMAL =============
+https://www.eslpod.com/website/show_all.php?cat_id=-9741&low_rec=80
 
+
+
+
+
+
+
+##############################################
+
+ESL Podcast 223 – A Mistake in the Hotel Bill
+
+Hotel clerk: Here’s the bill for your four- night stay. Would you like the incidentals charged to your credit card?
+
+May: Incidentals? I think there’s some mistake. I didn’t order any pay-per- view movies and I never ordered room service. And, I didn’t have any spa services, either.
+
+Hotel clerk: Are you sure? We show three movies and two room service orders.
+
+May: I’m positive. Could I speak to a supervisor, please?
+
+Hotel clerk: He’s not on duty right now, but let me see if I can resolve this for you. How many of these charges were made in error?
+
+May: All of the them. Is it possible that my bill was switched with another room’s? As I said, I didn’t order any movies, I haven’t had any room service, and I haven’t visited the spa since I checked in to the hotel.
+
+Hotel clerk: I see. I’ll need to check with each of those departments to determine whether a mistake has been made.
+
+May: How long will this take?
+
+Hotel clerk: Not long, I’m sure. If you could take a seat in the lobby...
+
+May: I have a plane to catch and I don’t have a lot of time. Is there a general manager I can speak to?
+
+Hotel clerk: I’m not sure. If you’ll have a seat, I’ll see if I can get Ms. Cardenes for you.
+
+May: Thank you. I’d appreciate it.
+
+----------------------------
+4 night stays: amount of time staying in hotel
+
+incidentals: extra cost that we have to pay
+
+pay-per- view movies : movies that we can watch in hotel room with pay extra
+
+room services: food get to the room
+
+I’m positive: absolutely sure
+  
+supervisor
+
+to be on duty: to be at work
+
+switched : 
+ 
+have a plane to catch
+
+general manager
+	
+
+##########################################################################
+https://www.eslpod.com/website/show_podcast.php?issue_id=3022874
+
+ESL Podcast 217 – Lost and Found 
+Airport employee: Hello, Portland Airport, Lost and Found. 
+
+Lucas: Hello. I was a passenger on a SunCal Airlines flight yesterday and I think I left my keys on the plane. 
+
+Airport employee: I see. To claim the item, you have to fill out a claim form. What did you lose again? Some luggage? You’ll need your claim receipt to get your luggage. 
+
+Lucas: No, I lost some keys on the airplane. Keys. I think I left them on my seat. Is it possible to find out if anyone has turned them in to your office? 
+
+Airport employee: I don’t know. Can you describe them? 
+
+Lucas: Well, they’re on a key chain and there are eight keys on it, including a car key. 
+
+Airport employee: Was there anything distinctive about the key chain? You’ll need to prove ownership if you want to claim them. 
+
+Lucas: No, it’s a plain key ring. Maybe I should come down to the office to see if I can identify them. What happens to property that’s unclaimed? 
+
+Airport employee: We keep it for 30 days and then we dispose of it. Don’t worry. We don’t have a policy of finders, keepers. If you lost some luggage, it’ll turn up. 
+
+Lucas: No, I lost some keys! Keys! Never mind. I’m coming down right now. 
+
+Airport employee: That’s a good idea. It’s easier to pick up your lost luggage than for us to send it. 
+
+Lucas: Uh! 
+
+
+
+Lost and Found
+
+claim: get sthg back
+
+claim form : paper filling info
+
+claim receipt: giay bien nhan
+
+turn them in: give something to someone in authority
+
+turn up: someone will find, it would be found
+
+ key chain: a small chain, usually made from metal or plastic, that connects a small item to a keyring. The length of a keychain allows an item to be used more easily than if connected directly to a keyring.
+ 
+ distinctive : anything special
+ 
+ to prove ownership: to show possession
+ 
+ plain : a normal, not special
+ 
+ identify : 
+ 
+ unclaimed : 
+ 
+ dispose : to get rid of, to throw out
+ 
+ finders, keepers : find something belong to you
+ 
+ Never mind : forget about it, tra loi gian du, chan ngay = used in refusing to answer a question
+ 
+
+##########################################################################
+
+ESL Podcast 210 – A Family Road Trip 
+https://www.eslpod.com/website/show_podcast.php?issue_id=2754413
+
+Our family decided to take a road trip across the country this year. The kids were really excited and my oldest son wanted to help navigate. Before the trip, we looked at the road maps and decided on our route and the points of interest we would try to see. Since we wouldn’t be taking a camper, we needed to make hotel reservations along the way. After a little planning, we were ready to go.
+
+The kids were behaving themselves the first day. My daughter was a little car sick in the morning, but we made it to our first stop without any major problems. On the second day, though, the kids were really acting up. They kept asking, “Are we there yet?” and they wanted to stop at every rest stop. My youngest son, who is only four, kept calling out the mile markers as we passed them, and I thought my head would explode if he didn’t stop. On top of that, my wife wanted to stop every few miles for a photo op and I thought we’d never get to the next town.
+
+By the third day, I was really questioning the wisdom of taking three young children on the road for 10 days. I suspect that after this vacation, I’ll need another one to recover from it. 
+
+
+road trip: A road trip is a long distance journey on the road. Typically, road trips are long distances traveled by automobile
+
+route: path of street
+
+points of interest: stop and see something
+
+Since we wouldn’t be taking a camper
+camper: big truck using for sleeping
+
+The kids were behaving themselves the first day
+behave: acting nice, acting good
+
+car sick: motion sick = feeling that you want to vomit because of the movement of a car
+
+first stop = first place to be overnight
+
+the kids were really acting up
+act up:  behave badly
+
+rest stop: point of highway we can stop to have bathroom or eat
+
+call out : To say in a loud voice
+
+mile markers:  a numbered milepost along a highway: used as a way of determining the exact location of a vehicle
+ 
+explode : 
+ 
+photo op : shot or photographs = take pictures
+ 
+question the wisdom = begin to down or thinking the bad idea
+
+
+##########################################################################
+ESL Podcast 1218 – Describing Relative Location
 https://www.eslpod.com/website/show_podcast.php?issue_id=18533954#
+Penelope: Tell me about the new town you’re moving to. 
+
+Outis: It’s called Nusquam and it’s smack dab in the middle of the country. 
+
+Penelope: Where is it exactly? 
+
+Outis: I can’t give you the coordinates, if that’s what you’re after. 
+
+Penelope: Of course not. I’m just trying to pinpoint where it is. Is it near Wichita, Kansas? 
+
+Outis: It’s nowhere near Wichita. It’s in the heart of a remote part of the country. 
+
+Penelope: Where is it relative to this town? 
+
+Outis: I can’t give you any reference points or tell you the distance. I’ll just say it’s on the outskirts of a medium-sized town and borders Nebraska. 
+
+Penelope: Why are you being so cryptic? 
+
+Outis: I’ll tell you that when you spill the beans on why you’re asking. 
+
+Penelope: I thought I’d come for an extended stay to help you get settled. 
+
+Outis: You’ve just answered your own question. 
+
 
 smack dab: exactly; precisely.
 It’s called Nusquam and it’s smack dab in the middle of the country. 
@@ -64,7 +250,29 @@ get settled = get comfortable in new place
 
 Penelope = nguoi vo chung thuy
 
+
+##########################################################################
+ESL Podcast 671 – Vacationing on an Island 
 http://www.eslpod.com/website/show_podcast.php?issue_id=10082404#
+
+Mohsen: I need to get off this island. I’m getting island fever.
+
+Ella: We’ve only been here two days. Give it a chance. We’re here to enjoy a slower pace of life, remember?
+
+Mohsen: When you said we were going on an island vacation, I didn’t know we’d be so isolated. There isn’t a living soul within five miles!
+
+Ella: This isn’t isolated; it’s secluded. We have privacy and serenity. Isn’t that what we wanted?
+
+Mohsen: I wanted a vacation with all of the creature comforts.
+
+Ella: That’s what we have, don’t you think? We’re staying in a very nice house.
+
+Mohsen: Yes, but what about the creature comforts? I have no Internet access and no cell phone service. This is what I call roughing it.
+
+Ella: We agreed that we both needed a little time away to unwind. The whole point of this vacation is for us to relax.
+
+Mohsen: I’m cut off from civilization and I have no access to email and my favorite websites. What could be more stressful than this?!
+
 
 get off = leave
 I need to get off this island
@@ -104,21 +312,52 @@ The whole point of this vacation is for us to relax.
 cut off from = to be segregated = bi co lap 
 I’m cut off from civilization
 
+
+##########################################################################
+ESL Podcast 1210 – Small Town Charm 
 https://www.eslpod.com/website/show_podcast.php?issue_id=18384809#
+Alisha: Hey, you’re back from your vacation. Where did you go? New York City? Miami?
+
+Ramon: I decided to spend my vacation in Maddieville.
+
+Alisha: Where is Maddieville? I’ve never heard of it.
+
+Ramon: It’s a small town about a six-hour drive from here. I read about it being a throwback to the days of small shops and friendly neighbors, with a charming old-fashioned main street. It was really nice.
+
+Alisha: I’m not sure I’d want to travel back in time. It doesn’t sound very exciting.
+
+Ramon: It wasn’t as lively as some places I could have gone, but I enjoyed the quaint shops, the unpretentious people, and the genuine friendliness.
+
+Alisha: What did you do for an entire week?
+
+Ramon: I perused the shops, ate at the family- owned restaurants, and learned about the quirky history of the town by shooting the breeze with the old- timers at the local bar.
+
+Alisha: To each his own, but that sounds like dullsville to me.
+
+Ramon: Then I guess you wouldn’t want to go back with me this summer for their wine festival.
+
+Alisha: Did you say wine? Maybe I shouldn’t dismiss small town charm quite so quickly.
+
 
 throwback = early time in history
 I read about it being a throwback to the days of small shops
 
 charming = atractive
+
 old-fashioned = no longer popular today
+
 main street = the most important street
+
 charming old-fashioned main street
+
 with a charming old-fashioned main street
  
 to travel back in time = to experience thing a way the world in the past
+
 I’m not sure I’d want to travel back in time
 
-quaint = atractive a little old fashin but still enjoy
+quaint = atractive a little old fashion but still enjoy
+
 but I enjoyed the quaint shops
  
 unpretentious = not attempting to impress others with an appearance of greater importance, talent, or culture than is actually possessed.
@@ -144,7 +383,219 @@ that sounds like dullsville to me
 
 dismiss = order or allow to leave; send away.
 I shouldn’t dismiss small town
+
+
+########################################################################## 
+ESL Podcast 173 - Buying Souvenirs 
+https://www.eslpod.com/website/show_podcast.php?issue_id=2167776#
+
+I was vacationing in Miami, Florida, and I went into a souvenir store to get some gifts for friends back home.
+
+Lydia: Could you show me where the T- shirts are?
+
+Clerk: Sure, they’re on the left, along the wall. Can I help you find something?
+
+Lydia: I’d like to get a T-shirt, but I’m not sure about the size. It’s for a friend who is about your size.
+
+Clerk: Well, in that case, you'll need a large . I only have these in medium or small, but I have these two in size large.
+
+Lydia: Do you have anything in another color or another style?
+
+Clerk: How about this one?
+
+Lydia: That’s great. Could you also recommend a gift for a young woman?
+
+Clerk: We have a lot of locally-made items. I don’t think you want a mug, a key chain, or a snow globe. But, how about some jewelry?
+
+Lydia: Oh, this bracelet is nice. How much is it?
+
+Clerk: It’s on sale for $36.
+
+Lydia: Okay. I’ll take the T-shirt and the bracelet. Do you have a box for the bracelet?
+
+Clerk: Sure, no problem. That will be $59.60 with tax.
+
+Lydia: There you go.
+
+Clerk: Here’s your change. Thanks for coming in! 
+
+souvenir store
+T-shirt = casual shirt, long hand shirt = informal shirt
+mug = coffee cup = a large cup
+key chain = ring that puts key = moc treo chia khoa
+snow globe = qua cau tuyet
+jewelry
+bracelet = deo co tay wrist
+
+clerk = nhân viên bán hàng
+
+There you go = giving something to someone
+
+change = money we get back = tien thoi
+Here’s your change. Thanks for coming in! 
+
+##########################################################################
+ESL Podcast 180 - Airport Layover 
+https://www.eslpod.com/website/show_podcast.php?issue_id=2277149#
+
+I was going to see a friend of mine in Oklahoma City and decided to use my frequent flyer miles. I booked a flight, but the only one they had had a long layover in Denver.
+
+I had three hours to kill and I decided to get something to eat at the food court. Unfortunately, I didn’t check my bags and had my roller bag and carry on with me. I lugged them with me, but when I got to the food court, all of the tables were taken.
+
+Man: Do you want to share my table?
+
+Ann: Oh, uh, thanks. That would be great. It’s packed in here.
+
+Man: Yeah, it’s always like this on Friday afternoons.
+
+Ann: You must travel a lot.
+
+Man: Yeah, it’s part of my job. It looks like you’ve got a lot of stuff with you. Do you want me to keep an eye on it while you get your food?
+
+Ann: Thanks, but I think I’ll take it with me . But, if you could save this seat for me, that would be great.
+
+Man: Sure. You got it.
+
+frequent = do alot many times
+frequent flyer miles = program that airline company, that are the "points" airlines and their partners award to their customers.
+layover = qua canh = a period of rest or waiting before a further stage in a journey.
+I was going to see a friend of mine in Oklahoma City and decided to use my frequent flyer miles. I booked a flight, but the only one they had had a long layover in Denver. 
+
+to have time to kill = extra time don't have anything to do
+food court = place at airport or shopping malls that have restaurant
+check my bags = go to checking courter and check-in luggages = gui hanh ly
+roller bag = suitcase that having roller = vali co banh xe keo
+carry on = luggages that you take with you
+lug = carry with heavy difficult to move
+table or chair were taken = sb alreay seated in
+I had three hours to kill and I decided to get something to eat at the food court. Unfortunately, I didn’t check my bags and had my roller bag and carry on with me. I lugged them with me, but when I got to the food court, all of the tables were taken
+
+
+to share = let someoneelse use something that you have
+Do you want to share my table? 
+
+
+It’s packed = meaning very crowd
+It’s packed in here. 
+
+
+to keep an eye on sthg = to watch sthg
+Do you want me to keep an eye on it while you get your food? 
+
+
+take it with me
+save this seat
+Thanks, but I think I’ll take it with me . But, if you could save this seat for me, that would be great.
+
+
+Sure. You got it = Yes I will do that for you = I will help you in that way
+
+
+
+##########################################################################
+ESL Podcast 191 – Changing Money 
+https://www.eslpod.com/website/show_podcast.php?issue_id=2525724
+
+I was at the airport to pick up my friend Sandra, who was visiting from Italy.
+
+Gustavo: Do you have everything?
+
+Sandra: Yes, I think so. But, I don’t have any U.S. dollars. Where can I change money? Can I do that here?
+
+Gustavo: You could, but I wouldn’t recommend it. The exchange rate is really high and so are the fees. I’ll take you to the bank tomorrow.
+…..
+The next day, I picked Sandra up from her hotel and we went to a branch nearby.
+
+Bank clerk: What can I do for you?
+
+Sandra: I’d like to exchange some currency and to get some U.S. dollars.
+
+Bank clerk: Okay, how much would you like?
+
+Sandra: How much is one Euro worth?
+
+Bank clerk: The current rate is one dollar to .8 Euros.
+
+Sandra: In that case, I’d like 500 U.S. dollars.
+
+Bank clerk: Okay. That will be 400 Euros. Would you like that in large or small bills?
+
+Sandra: I’d like a mix of both, I’d like some change, too.
+
+Bank clerk: That’s no problem. Please sign here. That will be $300 in $20’s, $150 in $10’s, and $45 in $5’s and $1’s. And, here’s $5 in change: quarters, dimes, and nickels.
+
+Sandra: That’s perfect. Thanks a lot.
+
+Bank clerk: Is there anything else I can help you with?
+
+Sandra: No, that’s all. Thanks for your help.
+
+Bank clerk: It’s my pleasure. Have a nice day. 
+
+
+Would you like that in large or small bills?
+large bills : > 100$
+small bills: 1 Usd
+
+I’d like some change, too. 
+change = coin
  
+quarters, dimes, and nickels
+quarters: 25 cent = 1/4 of a dollar
+dimes: 10 cent
+nickels: 5cent
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

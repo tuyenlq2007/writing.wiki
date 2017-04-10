@@ -1,0 +1,4554 @@
+
+	
+1) 3000 words
+2) Sentences
+3) How to test...
+
+
+
+------------------------------------------------------------------------------------------------------------------------				
+------------------------------------WRITING------------------------------------------------------------------		
+------------------------------------------------------------------------------------------------------------------------
+	In general, high-level is used to describe operations that
+	where overall goals and systemic features are
+	Software requirements derived from 
+	source code can be directly	implemented without
+	focusing on the details of 
+	the implementation of 
+	A business process is a set of interconnected 
+	A business process includes all 
+	For example
+	An integration solution can span multiple system
+	When determining integration solution requirements, the integration specialist must
+	An integration solution consists of one or more related business processes
+	Integration specialists, business analysts, and architects work together to define
+	...involves the following steps:
+	The integration specialist must identify and characterize the different types of
+	The following illustration shows...
+	The following sections describe several types of ...
+	Worklist users are assigned work directly by...
+	Users can be grouped by role
+	Client users interact with a business process indirectly, by using applications that....
+	The technical infrastructure of an organization can consist of a variety of 
+	including ...
+	The integration specialist focuses on...
+	In addition, the integration specialist must determine
+	Business events are exchanges of messages or tasks that occur between actors during...
+	A business event indicates that a business activity has taken place...
+	Business events contain business data.
+	suppose a create new customer event occurs during the execution of a customer management app..
+	In the process of creating a new customer, the application might receive
+	In WebLogic Integration, business events are sent as either XML or binary messages
+	The integration specialist needs to analyze the technical aspects of the data flow...
+	data transformations are needed between the source data and target data
+	the sample scenario indicates response time requirements
+	we can assume that when a new purchase order is created ...
+	based on the current volume of work
+	Using WebLogic Integration in a clustered environment
+	Common design goals include
+	Challenges in testing Banking domain
+	Getting access to production data 
+	The biggest challenge in testing
+	There may be the cases where requirements are not documented well
+	to lead to functional gaps
+	the best standards for testing processes
+	activities within <programName> in order to ensure 
+	to test interaction between components at the earliest points and at the conclusion of unit test
+	Testing will be taken place by the development team
+	Unit testing is required to verify how an individual piece of the software operates according to the design specification
+	Be able to detect
+	To isolate a unit 
+	To meet the entrance criteria 
+	To verify that system is functioning according to
+	to validate that all software module dependencies
+	A functional failure that cause the system to crash
+	The purpose of the test planning process is
+	to transform the test strategy into an operational plan
+	It defines the objectives of
+	The planning and control of the test are continuous activities
+	The initial planning will take place first
+	Information from monitoring what is going on
+	may cause
+	controlling actions to be taken
+	but most often they are not tested explicitly
+	A task is a series of actions to achieve a goal
+	The most common style is the statement style
+	A model is a small representation of an existing or planned object
+	A table is a compact collection and arrangement of related information
+	Tables may be used for
+	All gathered requirements would be classified
+	All functional areas are to be divided into three priority groups
+	ProductBackLog will be sent to whole team
+	This is what we all do all the time, mostly without thinking about it
+	A walk-through is a step-by-step presentation of requirement by the Product Owner at a walk-through meeting
+	The secondary objective is to create a common understanding of the contents
+	A technical review is a peer group discussion activity that focuses on achieving
+	The output consists of
+	The purpose of the test analysis and design activities is to produce
+	the necessary test environment based on 
+	An automation System is a platform developed by integrating various hardware and software resources
+	Based on ... , test designers or testers prepare
+	Before Test Data Preparation activity starts Development shall request test data
+	Development shall use as much test data obtained from Customer as possible
+	Let you monitor daily operations for all testing types
+	It enables efficient creation of
+	Enhance efficiency by enabling the reuse of components
+	Provide reliable issue detection
+	Ensure an uninterrupted automated testing process with minimum human intervention
+	Retains ‘Test Execution History’ for all suites
+	This diagram describes the structure of a system engine
+	This is a high-level description of each class to provide scope and context for the project
+	is a programming paradigm based on the concept of
+	and code, in the form of procedures, often known as methods
+	Along with abstract methods, an interface may also contain 
+	is an extensible program-code-template for creating objects
+	polymorphism refers to a programming language's ability to process objects differently depending on
+	More specifically, it is the ability to redefine methods for
+	abstraction is a process of hiding the implementation details from the user
+	only the functionality will be provided to the user...
+	which defines how a client may access a database
+	is an iterative approach to 
+	It works by breaking projects down into little bits of user functionality called user stories
+	Customer satisfaction by early and continuous delivery of valuable software
+	Welcome changing requirements, even in late development
+	Helping the Product Owner to maintain the Product Backlog in a way that ensures the needed work is
+	Coaching the team in order to deliver high-quality features
+	Helping the Scrum Team to avoid or remove impediments
+	Agile testing is a software testing practice that follows the principles of 
+	Agile development recognizes that testing is not a separate phase, but a part of
+	Agile teams use a "whole-team" approach to make sure 
+	Estimation is a prediction of how much time it takes to perform an activity.
+	An estimate is typically based on the professional understanding of
+	to prevent unauthorized access
+	ability to interact with specified systems
+	under stated conditions for a stated period of time
+	to restore itself to full operation after an abnormal event
+	that relate to the users' effort for learning its application
+	that relate to the users' effort for operation and operation control
+	Testing is a profession
+	It requires certain skills and capabilities of
+	A person’s personality is very difficult to change
+	It is not necessarily so, but it certainly helps.
+	Knowledge of how software development is done gives an invaluable insight into what could cause errors
+	Having a background in the product domain can also be a great help in...
+	It facilitates the understanding of the requirements and the necessary test environment
+	there are a number of different test roles involved
+	Again we need to consider what testing is.
+	sometimes we get into a situation where we have to negotiate
+	we can come to an agreement simply by talking and explaining our needs and constraints to each other	
+	Test teams are composed of a number of roles
+	A role can be filled by one or more people
+	One person can fill one or more roles
+	The distribution of the roles must be done with
+	These ways of distributing responsibilities have...
+	The risks related to distributed, in-sourced, and outsourced testing fall within the areas of...
+	The work breakdown structure for the task assignment must be performed to a rather large level of detail
+	so that nothing is left out and nothing performed twice
+	Without trust between the people working together and relying on each other the work will not be done properly
+	This goes for all kinds of work
+	work is split-up between different organizations
+	how testing brings value to the company
+	Test automation is not an easy task. It requires a certain level of maturity to be able to use Test automation efficiently.
+	the investment in (testing) tools as the serious decision it is
+	We cannot get a computer to be creative and think outside of the box.
+	Automation may help solve problems caused by:
+		 Work that is to be repeated many times
+		 Work that it is slower to do manually
+	There may be a number of alternative solutions
+	The point to make clear is how a new tool will fit into the overall goals for the company
+	Testing standards—Telling you how to actually test.
+	to occupy a special position
+	in a situation where we lose control and are unable to solve the problems
+	Software development needs to be able to stay in control
+	foresee problems
+	prevent them or mitigate them in a mature way
+	processes can be managed, measured, and continuously improved
+	The responsible person must follow up on the progress.
+	The greatest impediment regarding measuring ROI is lack of
+	people were asked to state their opinion of
+	One small exception is
+	One of the more reliable ways to determine the actual maturity of a softwareproducing organization is by using
+	a primary testing goal was to demonstrate that the software satisfied its specifications.
+	testing became an activity that was integrated into
+	The view of testing was broadened
+	The characteristics of each level are described
+	Responsibilities are assigned for these activities and tasks
+	They are necessary to achieve the goals
+	they have an influence on the implementation and adaptation.
+	This will give the assessment team guidelines on
+	The assessment procedure will be carried out by a team
+	The authors of TPI point out that...
+	should be aligned with other initiatives, such as
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+
+	3)Descriptive Paragraphs
+		Properties
+	 
+			size
+				Polar bears are big in size.
+			color
+				Polar bears are usually white in color.
+			shape
+				Polar bears have a special shape.
+			purpose
+				The purpose of the polar bear's fur is to keep it warm.
+
+				
+		Measurement
+			length
+				The length of a polar bear's claws is 20 cm.
+			width
+				The width of a polar bear's head is about 50 cm.
+			mass/weight
+				Polar bears weigh up to 650 kg.
+			speed
+				Polar bears can swim at a speed of 40 km per hour.
+
+		Analogy
+			is like
+				A polar bear is like other bears in shape.
+			resembles
+				A polar bear resembles other bears in shape.
+		
+		Location
+			in
+				Most of Canada's manufacturing is located in Ontario and Quebec.
+			above
+				The ceiling is above us.
+			below
+				Most of Ontario is below Hudson Bay.
+			beside
+				Quebec is located beside Ontario.
+			near
+				Many companies are located near Toronto.
+			north/south/east/west
+				Ontario is west of Quebec.
+		
+		Words
+			Use more descriptive words:
+				deep dask blue ocean
+			Describing Things
+				It is made of..
+					The table in my room is made of wood.
+				It consists of……
+					This city consists of many mysterious people. 
+			Describing People or Places
+				As & like
+					She singslikean angel 
+					My friend lookslikeAntony Hopkins. 
+					I cannot cookasmy mother I want to join armyasa pilot
+		
+		TRANSITIONAL WORDS FOR DESCRIPTIVE PARAGRAPH
+			1)Give an Example	 
+				for example
+					For example, a petty thief who might take the risk of a gaol term of 6 months would not risk 20 years for the same crime.
+					An example of how environmental factors can lead to crime is	
+				for instance
+					One instance that shows how environmental factors may lead to crime is ……..	
+				in particular
+					I love fruit. In particular, I like bananas, pineapple, and berries. 
+				specifically 				
+					I like to travel. Specifically, I enjoy places with old cathedrals. 
+				The first (second, another, etc.) example/reason is
+					My friend hates skiing for several reasons. The first reason is that she dislikes being cold. Another reason is that she often falls. 
+					
+			2)Adding Information
+				and 
+				not only . . . but also 
+				also 
+					My friend speaks Korean and English. She also speaks Chinese.
+				moreover (more formal) = hơn nữa, ngoài ra, vả lại, vả chăng
+					Cheating is dishonest. Moreover, it hinders students from learning.
+				furthermore (more formal) = hơn nữa, vả lại
+					Students should be on time. Furthermore, they must be prepared. 
+				in addition (more formal) 		
+					You must complete this essay by 5 p.m. In addition, you must do the exercises on page 47. 
+					
+				
+			3)To Explaining  
+				in other words
+					He was late to class again. In other words, he didn't wake up on time.
+				as an illustration = sự minh hoạ
+					This can be illustrated by ……
+					…… clearly illustrates how environmental factors may contribute to crime.	
+					
+			4)Showing a Result
+				thus = vậy, như vậy, như thế
+						He accepted her offer and thus became Under Sheriff of Ouray County, Colorado.
+						Thus their evening began on a pleasant note and ended much the same.
+						
+				so 
+					Janet passed her exam, so she is very happy.
+				as a result 
+					Tim was late. As a result, we could not go to the concert. 
+				therefore 
+					James is not feeling well. Therefore, he will not be here today. 
+				as a consequence 
+					I forgot that the cake was in the oven. As a consequence, it burned.
+				consequently (more formal) 
+					Tina lost her keys. Consequently, she could not drive home. 
+
+			5)To Emphasize
+		 
+				above all = You say above all to indicate that the thing you are mentioning is the most important point.
+					Above all, chairs should be comfortable.
+					Social services departments must accept, above all, the role of the parents.
+				after all = You use after all when introducing a statement which supports or helps explain something you have just said. 
+					I thought you might know somebody. After all, you're the man with connections
+				certainly = You use certainly to emphasize what you are saying when you are making a statement. 
+					The public is certainly getting tired of hearing about it.					
+				indeed = You use indeed to introduce a further comment or statement which strengthens the point you have already made. 
+					thực vậy, thực mà, quả thực, thực lại là
+					We have nothing against diversity; indeed, we want more of it.	
+				in essence = You use in essence to emphasize that you are talking about the most important or central aspect of an idea, situation, or event.
+					Though off-puttingly complicated in detail, local taxes are in essence simple.
+				in fact
+					The bookstore sells cards. In fact, they have the best cards around. 
+				in other words = You say in other words in order to introduce a different, and usually simpler, explanation or interpretation of something that has just been said.
+					The mobile library services have been reorganised–in other words, they visit fewer places. 	
+				of course = You say of course to suggest that something is normal, obvious, or well-known, and should therefore not surprise the person you are talking to. 
+					Of course there were lots of other interesting things at the exhibition						
+				to repeat
+				surely
+				truly
+				actually 
+					James is actually the first person I have known who has been to Africa. 
+					
+			6)Showing a Contrast
+				but 
+				however = You use however when you are adding a comment which is surprising or which contrasts with what has just been said. 
+					This was not an easy decision. It is, however, a decision that we feel is dictated by our duty. 
+				on the other hand = You use on the other hand to introduce the second of two contrasting points, facts, or ways of looking at something.
+					She hates housecleaning. On the other hand, she doesn't mind cooking.
+					On the one hand I'd like a job that pays more, but on the other hand I enjoy the work I'm doing at the moment
+				otherwise = khác, cách khác
+					Students should attend class. Otherwise, they may lose their status.
+					men who want to provide positive role models for kids who might otherwise be out on the streets.
+				instead 
+					I am not going out tonight. Instead, I will stay home and watch a video. 
+				in contrast (more formal) 
+					Women usually enjoy shopping. In contrast, men often dislike it.
+				
+			7)Showing a Concession
+				yet = còn, hãy còn, còn nữa
+					He knows that he should do his homework, yet he never does it.
+				nevertheless (more formal) = tuy nhiên, tuy thế mà
+					I need to wear reading glasses. Nevertheless, I hate how I look in them. 
+				even so = You use even so to introduce a surprising fact which relates to what you have just said. 
+					I know you don't like to study. Even so, you must pass your exam.				 
+				although
+					Although the book is difficult to read, it is very interesting. 
+				even though 
+					Even though the book is difficult to read, it is very interesting. 
+				despite the fact that . . . 
+					Despite the fact that Kate is good at tennis, she lost the match. 
+				despite 
+					Despite Kate's skill at tennis, she lost the match. 
+			
+			8)Showing a Similarity
+
+				likewise (more formal) 
+					Math was hard for me in high school. Likewise, it is hard in college.
+				similarly (more formal) 
+					Houseplants require much care and attention. Similarly, outdoor plants must be cared for properly. 
+				in the same way 
+					Rock climbing takes much practice and skill. In the same way, learning to write well requires a great deal of practice.
+
+			9)Giving an Alternative
+				or 
+					We can go to the beach, or we can go to the mountains. 
+				either . . . or 
+					You can either ride the bus or walk to my apartment. 
+				neither . . . nor (more formal) 
+					I like neither that person nor his brother. 
+			
+			12)Showing a Condition
+				whether . . . or 
+					Whether you are coming or not, I am still going to Amy's party.
+				if . . . (then) 
+					If you want to get good grades, then you must do your homework. 
+					
+			To Show Relationships		 
+				although
+				as a result
+				at the same time
+				because
+				consequently
+				either/or
+				even so
+				in the same way
+				likewise
+				neither/nor
+				similarly
+				since
+				still
+				therefore
+				thus
+				while
+				yet
+				
+			9)To Show Time
+		 
+				afterward
+				at last
+				before
+				during
+				earlier
+				eventually
+				finally
+					Finally, I know that she has great potential. 
+				first
+					First, I think that she is studying hard. 
+				immediately
+				in the meantime
+				in time
+				last
+				later
+				meanwhile
+					Jeff was working hard to clean the house. Meanwhile, his brother was watching television.
+				next
+				previously
+				respectively
+				second
+					Second, I believe that she is a bright student. 
+				secondly
+				soon
+				then
+				third
+				thirdly
+				today
+				tomorrow
+				yesterday
+				
+			10)To Generalize
+		 
+				all in all
+				as a rule
+				as usual
+				for the most part
+				generally speaking
+				in general
+				on the whole
+				ordinarily
+				typically
+				usually
+				
+			11)To Summarize
+		 
+				accordingly
+				after all
+				as a result
+				consequently
+				in any case
+				in brief
+				in conclusion
+					In conclusion, I feel that she deserves to win the scholarship.
+				in short
+				in summary
+					In summary, we should offer her some financial help. 
+				in the long run
+				on the whole
+				to sum up
+			
+			
+	
+	1)Definition Paragraphs
+		The following words can help you to write a good definition paragraph:
+
+			1.    "is defined as"
+
+			Example: A pest is defined as any animal or plant that damages crops, forests, or property. 
+
+			2.     "is a kind of" 
+
+			Example: A pest is a kind of animal or plant that damages crops, forests, or property. 
+
+	2)Classification Paragraphs
+		The following words can help you to write a good classification paragraph: 	 
+			is a kind of
+				Coal is a kind of non-renewable resource.
+			can be divided into
+				Energy resources can be divided into two types.
+			is a type of
+				Coal is a type of non-renewable resource.
+			falls under
+				Coal falls under the category of non-renewable resources.
+			belongs to
+				Coal belongs to the category of non-renewable resources.
+			is a part of
+				Coal is a part of the category of non-renewable resources.
+			fits into
+				Coal fits into the category of non-renewable resources.
+			is grouped with
+				Coal is grouped with non-renewable resources.
+			is related to
+				Coal is related to other non-renewable resources.
+			is associated with
+				Coal is associated with other non-renewable resources.
+
+	
+				
+		
+	4)Compare and Contrast Paragraphs
+
+		Similarities
+			is similar to
+				Spring weather in Vancouver is similar to spring weather in Halifax.
+			both
+				Both Vancouver and Halifax have rain in the spring.
+			also
+				Halifax also has a rainy spring season.
+			too
+				Halifax has a rainy spring season, too.
+			as well
+				As well, Halifax has rainy spring season.
+
+
+		Differences
+
+			on the other hand
+				On the other hand, winter is much colder in Halifax.
+			however
+				However, winter is much colder in Halifax.
+			but
+				Vancouver has a mild winter, but Halifax has a cold one.
+			in contrast to
+				In contrast to Vancouver, Halifax has a cold winter.
+			differs from
+				Halifax differs from Vancouver by having a cold winter.
+			while
+				While Vancouver has a mild winter, Halifax has a cold winter.
+			unlike
+				Unlike Halifax, Vancouver doesn't get much snow.
+				
+		Study expressions that are used to compare and contrast ideas 
+			in contrast
+			on the other hand
+			however
+			but
+			although
+			similarly
+			like
+
+	5)Sequence Paragraphs
+
+		Order
+
+			first, second, third, etc.
+				First, you need to become a leader of a political party.
+				Second, you need to win a seat in the House of Commons.
+				Third, your party must have a majority of seats.
+			both
+				Both Vancouver and Halifax have rain in the spring.
+			in the beginning
+				In the beginning, you need to become a leader of a political party.
+			before
+				Before becoming the prime minister, you need to become the leader of a political party.
+			then
+				Then, you must win a seat in the House of Commons.
+			after
+				After winning a seat in the House of Commons, you must make sure you have a majority of seats.
+			finally
+				Finally, after all these steps, you can call yourself the Prime Minister.
+			at last
+				At last, you can call yourself the Prime Minister.
+			subsequently
+				Subsequently, you must make sure you have a majority of seats in the House of Commons.
+
+
+		Time
+
+			recently
+				She was recently elected Prime Minister.
+			previously
+				She is the new Prime Minister. Previously, she worked as a lawyer in Toronto.
+			afterwards
+				She won the party leadership last year. Afterwards, she won the election.
+			when
+				When she won the party leadership, she was still working as a lawyer.
+			after
+				After winning a seat in the House of Commons, you must make sure you have a majority of seats.
+
+	6)Choice Paragraphs
+		Point of View
+			 
+			in my opinion
+				In my opinion, hockey is more fun than lacrosse.
+			belief
+				My belief is that hockey is more fun than lacrosse.
+			idea
+				My idea is that hockey is more fun than lacrosse.
+			understanding
+				My understanding is that hockey is more fun than lacrosse.
+			I think that
+				I think that I would prefer to play hockey and not lacrosse.
+			I consider
+				I consider hockey to be more exciting than lacrosse.
+			I believe
+				I believe hockey is more exciting than lacrosse.
+			it seems to me
+				It seems to me that hockey is more exciting than lacrosse.
+			I prefer
+				I prefer hockey over lacrosse.
+
+
+		Personal Opinion
+			 
+			like/dislike
+				I like the sport of hockey because it is fast and exciting.
+			hope
+				I hope that I can play hockey in the future.
+			feel
+				I feel that hockey is my favorite sport.
+
+	7)Explanation Paragraphs
+
+		Cause
+			because
+				People moved to Canada from Europe during the nineteenth century because they had poor living conditions in Europe.
+			since
+				Since living conditions in Europe were terrible, many people moved to Canada.
+			as a result of
+				People moved to Canada from Europe as a result of poor living conditions in Europe.
+			is/was due to
+				The large influx of people to Canada was due to economic pressures in Europe.
+
+
+		Effect
+			therefore
+				Living conditions in Europe were terrible. Therefore, many people moved to Canada for a better life.
+			thus
+				Living conditions in Europe were terrible. Thus, many people moved to Canada for a better life.
+			consequently
+				Living conditions were terrible in Europe. Consequently, many people moved to Canada.
+			hence
+				Living conditions were terrible in Europe. Hence, many people moved to Canada.
+			it follows that
+				Living conditions were terrible in Europe. It follows that many people moved to Canada.
+			if... then
+				If living conditions were better in Europe, then fewer people would have moved to Canada.
+
+	8)Evaluation Paragraphs
+
+		Criteria for Evaluation
+
+			good/bad
+				The use of pesticides such as DDT is bad for the environment.
+			correct / incorrect
+				The belief that pesticides must be used is incorrect.
+			moral / immoral
+				The use of pesticides to control pests is immoral because it harms the environment.
+			right / wrong
+				It is wrong to use pesticides because they harm the environment.
+			important / trivial
+				The issue of pesticides is an important one because it affects the environment.
+
+
+		Recommendation
+
+			suggest
+				I suggest that pesticides should not be used to control pests.
+			recommend
+				I recommend that pesticides should not be used because they are harmful to the environment.
+			advise
+				I would advise farmers not to use pesticides if possible.
+			argue
+				I would argue that pesticides should not be used because they harm the environment.
+	
+	
+	
+	
+------------------------------------------------------------------------------------------------------------------------				
+-------------------------------------ING clause----------------------------------------	
+------------------------------------------------------------------------------------------------------------------------	
+A clause is a part of a sentence. Some sentences have two or more clauses
+
+	If the -ing clause is first (as in the second example), we write a comma (,) between the clauses.	
+
+	(and)-ing
+		When two things happen at the same time, you can use -ing for one of the verbs. The main clause
+		usually comes first
+			•  I've just seen Carol. She's in the bar having a drink. (= she is in the bar and she is having
+			a drink)
+			•  A man ran out of the house shouting. (= he ran out of the house and he was shouting)
+			•  Do something! Don't just stand there doing nothing!
+	
+	(while, when) -ing
+		We also use -ing when one action happens during another action. We use -ing for the longer
+		action. The longer action is the second part of the sentence:
+		
+			•  Jim hurt his arm playing tennis. (= while he was playing)
+			•  Did you cut yourself shaving? (= while you were shaving)
+			You can also use -ing after while or when:
+			•  Jim hurt his arm while playing tennis.
+			•  Be careful when crossing the road. (= when you are crossing)
+	
+	after -ing:
+			•  After finishing her work, she went home.
+			If one short action follows another short action, you can use the simple -ing form (doing instead
+			of having done) for the first action:
+			•  Taking a key out of his pocket, he opened the door.
+	having (done)	
+		When one action happens before another action, we use having (done) for the first action:
+			•  Having found a hotel, we looked for somewhere to have dinner.
+			•  Having finished her work, she went home.
+		
+	(because) -ing
+		You can use an -ing clause to explain something or to say why somebody does something. The
+		-ing clause usually comes first:
+			•  Having already seen the film twice, I didn't want to go to the cinema. (= because I had
+			already seen it twice)
+			•  Feeling tired, I went to bed early. (= because I felt tired)
+			•  Being unemployed, he hasn't got much money. (= because he is unemployed)
+			•  Not having a car, she finds it difficult to get around. (= because she doesn't have a car)
+
+
+			
+------------------------------------------------------------------------------------------------------------------------				
+-------------------------------------ING form---------------------------------------------------------------------------	
+------------------------------------------------------------------------------------------------------------------------	
+
+Compound Nouns and Collocations with -ING
+
+	With compound nouns, we stress the FIRST word:
+		a swimming pool
+	With collocations, we stress the SECOND word:
+		a developing country
+-----------		
+The –ing form can be used like a noun, like an adjective or like a verb.
+	Smoking is forbidden.
+	I have a long working day.
+	I don't like dancing.
+
+NOUN	
+	When it is used like a noun it may or may not have an article before it.
+		Marketing is a very inexact science. 
+		The marketing of the product will continue for a few months yet.
+		
+	It can also be part of a 'noun phrase'.
+		Speaking to an audience is always stressful.
+		Swimming after work is very relaxing.
+		
+	In formal English, we would use a possessive with the –ing form. In informal English, many people do not.
+		I'm angry about his missing the meeting. 
+	Do you mind my coming?
+
+ADJECTIVE	
+	As an adjective, the –ing form can be used before a noun.
+		I was met by a welcoming party at the airport. 
+		Let's go to the meeting room.
+	The –ing form is used after prepositions. 
+		Before leaving, you need to speak to Sarah.
+		After discussing it with her, I've changed my mind.
+		Instead of feeling sorry for yourself, do some work for charity.
+	Notice that when 'to' is used as a preposition, it is followed by the –ing form.
+		I don't object to working this Sunday.
+		I'm looking forward to seeing him again. 
+		I'm used to working long hours.
+VERB
+	There are many verb + -ing combinations. Here are some common ones:
+		I admit telling her.
+		I appreciate having the raise.
+		I avoid speaking to him. 
+		I consider blowing your nose in public to be wrong.
+		I delayed coming until the last possible moment.
+		He denied telling her.
+		I detest going to parties.
+		I enjoy dancing.
+		I feel like having a party.
+		I've finished writing the report.
+		I've given up going to the gym.
+		I can't help thinking about it.
+		I can't imagine ever leaving this company.
+		I don't mind doing that.
+		He put off talking to her as long as he could.
+		I can't stand drinking beer. 
+	Some verbs can be followed by either the infinitive or –ing form but with different meanings. Here are some common ones:
+		I stopped smoking last month. (I no longer smoke.) 
+		I stopped to smoke a cigarette. (I stopped what I was doing and had a cigarette.)
+		I remember telling him. (A memory of the past.)
+		I must remember to tell him. (Something to remember for the future.)
+		I'm interested in finding out more details. (Interested about the future.)
+		I was interested to read his report. (Interested in the past.) 
+	Some verbs can be followed by either the infinitive or –ing form but with the same meaning. Here are some common ones: 
+		I love to go shopping.
+		I love going shopping.
+		I'm afraid to fly.
+		I'm afraid of flying.
+		I started to learn English 5 years ago.
+		I started learning English 5 years ago.
+
+-------------------	
+#1 – Use the -ING form of verbs in continuous tenses
+
+	Continuous tenses are when an action is in progress, for example:
+		Present continuous:
+			I’m studying English.
+			She’s watching TV.
+			We’re having lunch at the moment.
+		Present perfect continuous:
+			I’ve been thinking a lot about this decision.
+			He’s been working here since 1995.
+			They’ve been waiting for you for an hour.
+		Past continuous:
+			When I came home last night, you were already sleeping.
+			I found $10 on the street while I was jogging in the park.
+		Future continuous:
+			Sorry, I can’t meet with you tomorrow afternoon. I’ll be taking my friend to the airport.
+			
+#2 – Use the -ING form when the verb is the subject of the sentence
+	Skiing is my favorite winter sport.
+	Eating vegetables is good for your health.
+	Living in an English-speaking country helps you improve your English fast.
+	
+#3 – Use the -ING form after prepositions
+	I improved my English by practicing every day.
+	We left the party after saying goodbye to everyone.
+	I can’t believe he passed the test without studying at all!
+	They’ve made a lot of money since launching their new product.
+	I want to talk to you about investing in the stock market.
+	Exception: Never use the -ING form after “to”:
+	I need to practice my English more.
+	My mother told me to study for the test.
+	We’d like to invest in this technology.
+	The girl didn’t want to leave the party.
+	
+#4 – Use the -ING form after these verbs in English
+	Here are some common verbs in English that are followed by -ing.
+	admit
+		The politician admitted stealing millions of dollars.
+	avoid
+		You should avoid eating after 10 PM.
+	consider 
+		Have you considered buying a laptop computer?
+	enjoy
+		I enjoy surfing and playing tennis.
+	finish
+		I finally finished cleaning the house at midnight.
+	can’t stand
+		I can’t stand going to parties where I don’t know anyone.
+	don’t mind
+		I don’t mind working overtime.
+	look forward to
+		I look forward to seeing you next week.
+	keep (continue)
+		My ex-boyfriend keeps calling me even though I’ve told him I don’t want to talk to him!
+	practice
+		I need to practice writing in English.
+	spend (time)
+		My roommate spends hours watching TV.
+	stop
+		He stopped smoking ten years ago.
+	suggest/ recommend
+		I suggest taking some time off.
+		The doctor recommended getting more rest.
+	Start, like, and love can be used with the infinitive or -ing. Both are correct!
+		The baby started to cry	= The baby started crying.
+		I like to run = I like running.
+		We love reading = We love to read.	
+	
+
+		
+------------------------------------------------------------------------------------------------------------------------				
+------------------------------------BUSINESS SENTENCES------------------------------------------------------------------		
+------------------------------------------------------------------------------------------------------------------------
+
+https://academichelp.net/samples/business-writing/
+
+
+1)Salutation
+The salutation is an important part of a letter. The choice of the right salutation depends on whether you know the person you are writing to and how formal your relationship is.
+Very formal (for official business letters)
+	• To Whom It May Concern:
+		Use only when you do not know to whom you must address the letter, for example, when writing to an institution.
+	• Dear Sir/Madam,
+		Use when writing to a position without having a named contact.
+	• Dear Mr Smith,
+		Use when you have a named male contact.
+	• Dear Ms Smith,
+		Use when you have a named female contact; do not use the old-fashioned Mrs.
+	• Dear Dr Smith,
+		Use when writing to a named doctor.
+	• Dear Prof Smith,
+		Use when writing to a named professor.
+	• Dear Xu Li,
+		Type the whole name when you are unsure of the recipient’s gender.
+Less formal but still professional (business letters)
+	• Dear colleagues,
+		Use when writing to a group of people.
+	• Dear Mary,
+		Use when writing to a named female.
+	• Dear John,
+		Use when writing to a named male.
+Informal (personal letters)
+These salutations should be used with people you are close to, as they might offend others.
+	• Hello guys,
+		Use when writing to a group of people you know very well.
+	• Hi,
+		Use when writing to one or more people you know very well.
+Greeting
+	Hello Dmitri, 
+	How is life? I haven't seen you for a long time. How are your children?
+
+Welcoming and Establishing a Rapport
+	• 	It’s my pleasure to welcome you to …
+	• 	I would like to welcome you to …
+	• 	Is this your first visit to …?
+	• 	Did you have a good journey?
+	
+*Introduction
+	• 	I would like now to begin by suggesting the following agenda.
+	• 	To start with, I think we should establish the overall procedure
+	• 	Is this okay with you?
+	
+2)Starting your letter
+
+There two ways in which business letters usually start: 
+	they make reference to a previous contact, for example, phone conversation, meeting, previous mail correspondence; 
+	or they are the first contact with the recipient.
+
+Making reference to previous contact
+	• I am (we are writing) regarding
+		your inquiry about … 
+		our phone conversation …
+	• In reply to your request …
+	• Thank you for contacting us.
+	• This letter is an accompanying document to the portfolio of my artwork I sent you earlier. 
+		The reason why I decided to contact you is that I would like to offer my paintings to be exhibited in the ARTcata Gallery
+		
+Contacting the recipient for the first time
+	• I am (we are) writing to 
+		inform you that …
+		confirm …
+		enquire about …
+		complain about …
+	• I am contacting you for the following reason.
+	• I recently heard about … and would like to …
+	
+Start statement
+		Today we have gathered here to discuss the matter of the further expansion of our company, specifically in the markets of our neighboring states.
+			
+Reason for writing
+	I'm writing with some good news – my wife is having a baby next month. We think it's going to be a girl, and we're very excited. But I also wanted to ask you something!
+	The Psychological Center at the NGO “Trust,” on January 10, will hold a seminar on the topic, “Introversion and Extroversion: Know Thyself” 
+		for all people who want to learn more about their own nature, 
+		better understand the nature of others, or who are simply enthusiasts of psychology. 
+		The event will take place at 6pm at the City Hall
+	 I am writing with regard to your 
+With reference to your website, the Associate position advertised therein demands a hardworking, focused, and determined individual who can perform managerial functions	 
+3) Paragraph
+
+Description		
+			Presentation				
+				This table represents statistical data regarding the visitors of our network in Colorado		
+				Mostly, they are students from nearby schools and colleges, but also representatives of creative professions
+				However, throughout the entire reporting period, our cafes have almost never been visited by “white collars,”
+				From this graph, you can see the correlation between the season of the year, and the rate of sales.
+				The main trend is that during the studying year, our sales usually increase due to the fact that 
+					our cafes are mostly located nearby educational institutions. 
+				So, students usually drop in before or after classes. 
+				As you can see, cafes that would allow services similar or close to those that our network offers are not numerous. 
+				GoldenRatio Gyms is a network of gyms functioning almost in every corner of Massachusetts
+				offering high quality services in everything concerning your physical shape!
+				We have the most advanced fitness equipment in the state
+				and the most democratic prices you can ever find
+				Well, you can judge by yourself
+				GoldenRatio offers our female clients equipment that perfectly matches the needs of the ... in re-building...
+				The lowest prices on the market combined with high standards of service and professionalism! 
+				the vast majority of our satisfied clients prefer us over our competitors
+				It is absolutely unique! Jian Fei is a nutrition and physical activities complex which will make your efforts much more effective and your results noticeable.
+					It is absolutely safe for your health! 
+					It is 100% effective! From the day you start Jian Fei and until the moment when you lose your first 5 kilograms, only 10 days will pass.
+						Perhaps, this is not the most outstanding promised result, but it is definitely the most outstanding guaranteed result!
+					It saves you time and your nerves!	
+					It is extremely affordable! Unlike many other programs, Jian Fei’s cost is reasonable, so anyone in need could afford it
+				So, as you can see, Jian Fei is exactly what you have been looking for	 
+				The main goals of the seminar will be to educate the attendees about the features of 
+					The audience will 
+					In addition, 
+					Later, Dr. Judy Smith, also holding a PhD in Psychology, will offer the attendees several tests 
+					Finally, Dr. John and Lillian Horowitz will introduce effective methods 
+				Larsen & Toubro is a US$14.3 billion technology, engineering, construction and manufacturing and financial services conglomerate
+				It addresses critical needs in key sectors including infrastructure, construction	
+				Its footprint extends across seven countries in addition to India. 
+				A strong, customer-focused approach, conformance to global HSE standards and the constant quest for top-class quality 
+					have enabled the Company to sustain leadership in its major lines of business for over 75 years.  
+				L&T was rated 58th Most Innovative Company by 
+					Forbes International , and 4th in the global list of ‘green companies’ in the industrial sector by Newsweek 
+				The evolution of L&T into a major engineering and construction organisation is among the more remarkable success stories in Indian industry
+				It was founded in Mumbai (then Bombay) in 1938 by two Danish engineers, Henning Holck-Larsen and Soren Kristian Toubro
+				Beginning with the import of machinery from Europe, L&T took on engineering and construction assignments of increasing sophistication
+				L&T offers turnkey solutions for the power sector with a wide capability spectrum covering supercritical coal and gas based projects.
+				The supercritical technology that L&T propagates is ‘greener’ than conventional techniques and represents a major advantage for industry
+				L&T Technology Services provides leading-edge engineering solutions to multiple industry sectors like automotive, aerospace, consumer 
+				The Company manufactures, markets and provides service support for industrial products, industrial machinery as well as construction and mining machinery				
+					This includes a wide range of industrial valves for critical applications, rubber processing machinery, surface miners, 
+				The product range also includes custom-engineered LV and MV switchboards for industrial sectors like power, refineries, petrochemical
+			Description
+				Readster is a small literary café, the first of its kind in Queenstown
+				The main idea is to combine two activities people enjoy: eating and receiving information
+				Thus, along with cuisine, Readster will offer its customers a variety of sources of information, 
+					starting from books and magazines, and ending up with scientific journals.
+				To put it in a different way, Readster will be a public library where visitors can order meals.
+				Various literary activities will be taking place in Readster from time to time, most likely on a scheduled (regular) basis.				
+				Among such activities, poetry and prose readings, literary contests, discussions and workshops, live music, and many others are planned.
+				The size of the Indian music industry, as per this Images-KSA Study, is estimated at Rs.11 billion 
+					of which about 36 percent is consumed by the pirated market and organized music retailing constitutes about 14 percen
+				Modern retailing has entered India in form of sprawling malls 
+				The consumer durables market can be stratified into consumer electronics comprising of TV sets, audio systems
+				The pharma retailing is estimated at about Rs. 300 billion, with 15 per cent of the 51 lakh retail stores in India being chemists
+				The gems and jewellery market is the key emerging area, accounting for a high proportion of retail spends
+			Vision and Target
+				Readster’s target clientele includes people aged 15-40, well-educated (with a humanitarian mindset), and creative.
+					As for the pricing policy, customers will not have to pay for each single order. Instead
+				For other food, the customers will have to pay.
+					However, our loyalty program for regular customers will allow them to include more dishes in the price of time they spend at Readster.
+				Readster creates an atmosphere of simple coziness so that 
+					nothing distracts customers from reading books while snacking, reading their works aloud, and so on. 
+			Mission and Goals
+				Readster will become a new center for the writers of Queenstown,
+					as well as for the creative youth
+				It will be not just a café, but a place for so-called literary get-togethers;
+			Strategies
+				In its establishment in Queenstown, Readster will rely on:
+			Planning			
+			
+			Assignment Changes
+				I know it is starting to look like a complete mess, but the boss has decided to change the assignment once again.
+					I tried to convince her, but… it’s for the third time this month, right? Well, here is what she wants now:
+						1. Work on the structure of the accessory section
+						2. Work on the title page. It must contain information about recent updates.
+							Mind that users should not have to scroll down the page—all information must be visible at a glance
+						3. Optimize the search engine. Results must be sorted by relevance and by date
+					I’ll do my best to postpone the deadline, since I understand how you must feel having to start all over again, but please hurry if you can!
+					
+			Duties and Responsibilities
+				Monday I join what I have seen is a phenomenal team with an outstanding...My hope is to continue the team's success and guide the team into its next journey.
+					Thank for warmly welcome me into our team & enjoy a safe and pleasent weekend.
+				Going forward, please have the team address the daily status to me
+				
+				I am James Dean, your new project manager. First of all, I am glad you are now working for our company				
+					Well, here is a brief review of your responsibilities
+					1. Write content. This is your first and primary function. You are required to write
+					2. Editing and proofreading content. Since we are using the services of freelance writers and photographers for our “Vox Populi” section, we must be sure that the quality of writing 
+					4. Several miscellaneous minor tasks.
+					The work is interesting, but requiring attentiveness and creativity, so I wish you good luck and hope you enjoy it!
+					If you have any questions regarding your duties, please contact me via email.
+					Or drop in for a cup of coffee—my office is two rooms down the corridor.
+				social security accounts for about a third of total public spending
+				
+			Request 
+				We are in need of a diligent afterschool chess curriculum taught 
+					by advanced-level players that would compliment the model of our educational goals.
+					We are looking for:
+			Report
+				Midnight Bookstores opened its first store in 2005, which garnered great respect and sales in its first quarter
+					In April of this year, the company has expanded by launching a new store in Greenlake. Greenlake is a sector in Seattle with 
+					a large reading population and a socio-economic base that fits the description of our target customers outlined in our business plan. 
+					The following is the work completed at our new store in Greenlake, displaying our consistent progress.
+					Work Completed
+						April 1st – Launch of the new store. Decorations in relation to April Fools Day. A count of 347 non-staff people entered the store.
+						April 3rd – Hired one clerk and one customer service representative.
+						April 10th – We had 6.3% more clientele buy our products than expected in our original assessments of the estimated progress.
+						April 11th – Better Business Bureau representatives visited our new store and gave it a 8.5/10 rating in customer service and environment.
+					Issues
+						Our original estimates in the sales of non-fiction books at the Greenlake store are down 4.6%. 
+						Because of adverse weather conditions caused by seasonal storms in this region, 
+							it was impossible to conduct research that required traveling.
+					Future Plans
+						The Greenlake store will invite Francis Reinfeld, author of the bestselling book How to Live Casually With No Money for a meeting with the public.
+							This is intended to increase sales in non-fiction books.
+						Starting February 1st, the group plans to start full-scale work on the second stage of the advertisement campaign project						
+					Summary
+						The amount of products sold in comparison with our original estimates have exceeded our expectations by an average of 2.8%.
+						The work on the advertising campaign project is proceeding as planned, despite there being some issues faced during the reporting period
+						
+					Record of Achievements 
+						Technological support in the launch and tracking systems for Mangalyaan
+						Metro projects being executed in Riyadh and Qatar as part of international consortiums
+						Engaged in building major new airports in Delhi, Mumbai, Bangalore, Hyderabad and internationally, in Sharjah, Oman. 
+						Building of INS Arihant – India’s first nuclear powered submarine. 
+						Design & manufacture of a wide range of switchgear products and systems exported to over 30 countries.
+						Building major infrastructure projects including ports, specialised bridges and highway projects. 
+			Making Proposals
+				• 	We’d like to propose that …
+				• 	We propose / suggest …
+				• 	Regarding your proposal, our position is …
+				• 	How do you feel about …
+				•  “My expectation is in the range of…”
+				•  “We would like to propose…”
+				•  “I was thinking…”
+				•  “That number may work, depending on other factors.”	
+	
+			Explain
+				• 	“For my unique skills, I would expect…”
+				• 	“We have conducted research that shows that…”
+				• 	Let me reassure you that…”
+				• 	“This is a very competitive (reasonable) price for the quality of…”
+				• 	“At my previous job, I automated reports which helped run operations more efficiently.”
+				• 	“I automated reports which saved 40 hours per month or $500 a day. The savings are being used to expand our location in the next year.” 
+				• 	“My entire team met their sales quotas.”
+				• 	“I increased department sales by 20% and doubled productivity in six months. Our team has been chosen to train new sales employees so that these benefits can be seen company-wide.” 
+
+			Responding to Suggestions
+				• 	Maybe it would be better to …
+				• 	Perhaps a better idea would be …
+				• 	May we offer an alternative? We propose that …
+				• 	From where we stand, a better solution might be …
+				
+			Prioritising
+				• 	“Our main concern is…”
+				• 	“Our intention is…”
+				• 	“It is important that we consider…”
+				• 	For that price, how about adjusting/ changing [another element].”
+				• 	Our main priority is 
+				• 	We might like to …
+	
+			Giving Clarification in Negotiations
+				• 	If I understood you correctly …
+				• 	Are you suggesting that …
+				• 	Do you mean …
+				• 	What exactly do you mean by …?
+				• 	I’m not sure I fully understand your point.
+				• 	Could you clarify one point for me?
+				• 	Could you be more specific?
+				• 	Can we summarize your position up to this point?
+				• 	Am I right in thinking that …?
+
+			Compromising
+				• If you were prepared to …, we might be able to…
+				• We are ready to accept your offer; however, there would be one condition.
+				• Would you be willing to accept a compromise?
+				• In return for this, would you be willing to …?
+				
+			*Dealing	
+				• 	“Additional research has shown…”
+				• 	“I didn’t realize the full responsibilities of this contract.”
+				• 	“Now that I have more information…”
+				• 	“I believe we should revisit pricing [salary].”
+				• 	“That number is no longer appropriate.”
+				• 	We can't offer you the raise you requested, but let's discuss some other alternatives.
+	
+			Anticipate objections	
+				• 	You’re not qualified enough.”
+				• 	You’re asking for too much.”
+				• 	“The economy is awful.”
+				• 	“Every new contract begins at this amount.”
+				• 	“Every starting employee earns this.”
+
+			Close the deal or walk away
+				• 	This looks good.”
+				• 	“I can work with this.”
+				• 	This is acceptable.”
+				• 	“That sounds great.”
+				• 	“After careful consideration…”
+				• 	“After much thought…”
+				• 	“I’ve decided to pursue another…”
+				• 	“Regrettably, I do not believe we will come to an agreement. I know a great person/ company that may meet your current needs.” 
+				•	This agreement is acceptable to us.
+				•	I think we have reached an agreement here.
+				•	That sounds reasonable.
+				•	I think we have a deal.
+				•	I believe we have an agreement.
+				•	I can agree to that.
+				• 	Let’s just summarise our agreement?
+				• 	I think you’ve covered everything.
+				• 	Let’s just confirm the details, then.
+				• 	Have I left anything out?	
+				•  “That number may work, depending on other factors.”	
+				
+			Making a request
+				You told me you have lots of baby clothes. Do you think I could borrow some for my baby? I've looked in the shops, and new baby clothes are so expensive … Could you let me know if this is OK?
+				• We would appreciate it if you would ...
+				• I would be grateful if you could ... 
+				• Could you please send me ... 
+				• Could you possibly tell us / let us have ... 
+				• In addition, I would like to receive ...
+				• It would be helpful if you could send us ...
+				• I am interested in (obtaining / receiving) ...
+				• I would appreciate your immediate attention to this matter.
+				• Please let me know what action you propose to take.
+				
+			Offering help
+				• Would you like us to ...?
+				• We would be happy to ...
+				• We are quite willing to ...
+				• Our company would be pleased to ...
+
+			Giving info
+				• 
+			Giving good news
+				• We are pleased to announce that …
+				• I am delighted to inform you that …
+				
+			Giving bad news
+				• We regret to inform you that …
+				• I’m afraid it would not be possible to …
+				• Unfortunately we are unable to … 
+				• After careful consideration we have decided …
+				
+			Complaining 
+				• I am writing to express my dissatisfaction with ...
+				• I am writing to complain about ...
+				• Please note that the goods we ordered on ( date )
+				 have not yet arrived.
+				• We regret to inform you that our order n° ----- is now
+				 considerably overdue.
+				• I would like to query the transport charges which seem
+				 unusually high.
+				
+			Apologising
+			(US: Apologizing)
+				• We are sorry for the delay in replying to ...
+				• I regret any inconvenience caused (by) ...
+				• I would like to apologise for the (delay, inconvenience)...
+				• Once again, please accept my apologies for ...
+				
+			Orders
+				• Thank you for your quotation of ...
+				• We are pleased to place an order with your company for..
+				• We would like to cancel our order n° .....
+				• Please confirm receipt of our order.
+				• I am pleased to acknowledge receipt of your order n° .....
+				• Your order will be processed as quickly as possible.
+				• It will take about (two/three) weeks to process your order.
+				• We can guarantee you delivery before ...(date)
+				• Unfortunately these articles are no longer available / 
+				are out of stock.
+				
+			Prices
+				• Please send us your price list.
+				• You will find enclosed our most recent catalogue and price list.
+				• Please note that our prices are subject to change without notice.
+				• We have pleasure in enclosing a detailed quotation.
+				• We can make you a firm offer of ...
+			Referring to payment
+				• Our terms of payment are as follows  ...
+				• Our records show that we have not yet received payment of ...
+				• According to our records ...
+				• Please send payment as soon as possible.
+				• You will receive a credit note for the sum of ...
+
+
+			Making arrangements
+				Useful questions
+					Are you free next Tuesday afternoon?
+					What time would you like to meet?
+					When would be convenient for you?
+					Could you please let me know?
+				Expressions of time
+					Use on with days: 
+						Could we meet on Monday?
+					Use in with months, years and other expressions: 
+						I'm going to visit my grandparents in October.
+					Use at with times and other expressions: 
+						Could you please call me at 3pm?
+					Use next to refer to future times: 
+						I hope we can meet again next week.
+					Use when to start a future time clause: 
+						Let's meet again when it is convenient.
+				Tenses
+					To speak about a timetable, use the present simple: 
+						Next term runs from 1 September until 16 December.
+					To speak about a future arrangement, use the present continuous: 
+						Mr Toshiko is coming to our next meeting.
+					To speak about a plan, use 'be going to': 
+						Next term we are going to learn about pollution.
+				Tenses in complex sentences about the future
+					I will call you when I get to the station.
+					I'm going to work with my dad when I finish school.
+					Let's go for a walk if the weather is good.
+					Will you visit the Eiffel Tower next time you are in Paris?
+		
+4)Ending your letter
+	Summary and End
+			I would like to summarize the presented data 
+			Based on the presented information, we believe our company has a great potential not only to expand in nearby markets, but also become a regional leader in our share of the market. Thank you.
+			So, do not waste your time—change your life with GoldenRation Gyms!
+			After a year of functioning in Queenstown as a single literary cafeteria, in the following three years Readster will be extended (if the business pays off) to the nearby towns; 
+				in five years the first Readster café will be opened in New York City, 
+				where it will be expected to compete with other literary cafes offering similar services.
+			The seminar is free; however, the attendees must register by phone at least two days before the seminar by calling the number specified below. Space is limited.	
+	Enclosures
+		• Please find enclosed (for letters)
+		• Please find attached (for emails)	
+		• I am enclosing ...
+		• Please find enclosed ...
+		• You will find enclosed ...
+	Offering future assistance
+		• If you require more information, please let us know.
+		• Please do not hesitate to contact us if you need any further assistance.
+	Referring to future contact
+		• I am looking forward to hearing from you soon.
+		• We are looking forward to meeting you on 21 January/in Tromsø.
+		• We would appreciate your reply at your earliest convenience.
+		• I look forward to seeing you next week.
+		• Looking forward to hearing from you, ...
+		• Looking forward to receiving your comments,
+		• I look forward to meeting you on the (date).
+		• I would appreciate a reply at your earliest convenience.
+		• An early reply would be appreciated.
+	
+5)Closing
+	Closing remarks
+		• If we can be of any further assistance, please let us know.
+		• If I can help in any way, please do not hesitate to contact me.
+		• If you require more information ...
+		• For further details ...
+		• Thank you for taking this into consideration.
+		• Thank you for your help.
+		• We hope you are happy with this arrangement.
+		• We hope you can settle this matter to our satisfaction.
+		• Referring to future business
+		• We look forward to a successful working relationship in the future.
+		• We would be (very) pleased to do business with your company.
+		• I would be happy to have an opportunity to work with 
+		• your firm.
+	Very formal
+		• Your sincerely,
+		• Sincerely yours,
+		• Respectfully,
+			Use when you’ve started with Dear Sir/Madam or To Whom It May Concern.
+		• Sincerely,
+			Use when you’ve started with Dear + name.
+	Less formal but still professional
+		• Kind regards,
+		• Warm regards,
+		• Regards,
+			not too formal but businesslike
+		• Best wishes,
+			even less formal
+	Informal
+		• Best,
+		• Hugs,
+		• Cheers,
+			Use with friends and colleagues you feel close to.
+			
+	Reply results
+		• That's good! Everything has gone smoothly
+		• It's a pleasure to work with you
+		• Thanks a ton 
+		• that looks really great
+		• thank you for your fast completion
+		• Everything is perfect
+		• 
+		• 	
+		
+		
+		
+		
+--------------------------------------------
+--------------------------------------------
+VOCABULARY	
+	A solution to a problem or difficult situation is a way of dealing with it so that the difficulty is removed. 
+		effective solutions to practical problems
+	An obstacle is an object that makes it difficult for you to go where you want to go, because it is in your way.
+		Most competition cars will only roll over if they hit an obstacle.
+		you must learn to overcome obstacles.
+	Something that is cohesive consists of parts that fit together well and form a united whole.
+		They had no group cohesiveness. They were in competition with each other all the time
+	A consensus is general agreement among a group of people.
+		The consensus amongst the world's scientists is that the world is ...
+		The question of when the troops should leave would be decided by consensus.
+	An operation is a highly organized activity that involves many people doing different things
+		the free banking system that has been in operation since the early eighties.
+		If a machine or device is in operation, it is working. 
+	An issue is an important subject that people are arguing about or discussing. 
+		to raise the issue of prize-money 
+		to express a view on political issues
+		The real issue was never addressed.
+		She avoided the issue by ordering a turkey sandwich
+		The growing problem is underlined
+		I read Germaine Greer's article with particular interest.
+	The components of something are the parts that it is made of
+		The management plan has four main components.
+		to keep the component parts of the system together.
+		to be making component parts for Boeing 757s.
+	A depiction of something is a picture or a written description of it.
+		to trace the depiction of 
+	People or things that are reliable can be trusted to work well or to behave in the way that you want them to. 
+		She was efficient and reliable.
+	If something or someone is efficient, they are able to do tasks successfully, without wasting time or energy
+	A judgment is an opinion that you have or express after thinking carefully about something
+		to make any judgments on the ...
+	In computer programming, a software framework is an abstraction in which software providing generic functionality 
+		can be selectively changed by additional user-written code, thus providing application-specific software.
+	To facilitate an action or process, especially one that you would like to happen, means to make it easier or more likely to happen.
+		The new airport will facilitate the development of tourism
+	Criticism is the action of expressing disapproval of something or someone. A criticism is a statement that expresses disapproval
+		unfair criticism of his tactics
+	If you tailor something such as a plan or system to someone's needs, you make it suitable for a particular person or purpose by changing the details of it.
+	account for: supply or make up a specified amount or proportion of
+		giải thích (cho)
+		social security accounts for about a third of total public spending			
+	by the way
+		incidentally (used to introduce a minor topic not connected with what was being spoken about previously).
+	Specifying (spesɪfaɪ  )
+	inconsistencies	 ('ɪnkəns'ɪstənsi  )
+	Diagram (daɪəgræm  )
+	corresponding (ˌkɒrɪˈspɒndɪŋ)
+	Stakeholders  (st'eɪkhoʊldəʳ  ) are people who have an interest in a company's or organization's affairs. 
+	display (dɪspl'eɪ  )
+	scenario (sɪn'ɑːrioʊ  , US -ner-  )
+	issue ('ɪsjuː )
+	intervention ('ɪntəʳv'enʃən  )
+	ensure (enʃ'ʊəʳ  )
+	oriented ('ɔːrientɪd  )
+	paradigm (p'ærədaɪm  ) 
+		A paradigm is a model for something which explains it or shows how it can be produced.
+	concept (k'ɒnsept  )
+	contain (kənt'eɪn  )
+	constant (k'ɒnstənt  )
+	enforce (ɛnˈfɔrs ) to give force to; urge
+	Experiment  (ɛkˈspɛrəmənt  )
+	Exposure (ɛkˈspoʊʒər  )  = sự phơi
+	regulate in American English (ˈrɛgjəˌleɪt  )
+	desired(dɪˈzaɪəd)
+	procedure in American English (proʊˈsidʒər  ; )
+	Compliance compliance in American English (kəmˈplaɪəns  ; 
+		Compliance with something, for example a law, treaty, or agreement means doing
+		what you are required or expected to do
+	prioritize in American English (praɪˈɔrəˌtaɪz  ; 
+	following in American English (ˈfɑloʊɪŋ  ; fälˈōiŋ)
+	domain (doʊˈmeɪn )
+	mature in American English (məˈtʊr  ;
+	candidate in American English (ˈkændəˌdeɪt  ; 
+	lower (ˈloʊər  ; lōˈər) in a place or on a level below another
+	escalate in American English (ˈɛskəˌleɪt  ; esˈkəlātˌ)
+	exploratory in American English (ɛkˈsplɔrəˌtɔri  ; 
+	classification (klæsɪfɪkeɪʃən  )
+	prohibitive in American English (proʊˈhɪbətɪv  ; 
+	prohibit in American English (proʊˈhɪbɪt  ;
+	eager eager1 in American English (ˈigər  ; ēˈgər)
+		adjective = ham, háo hức, hăm hở, thiết tha, hau háu
+		If you are eager to do or have something, you want to do or have it very much. 
+	elaborate in American English (ɪˈlæbəˌreɪt 
+		adjective
+		You use elaborate to describe something that is very complex because it has a lot of different parts. 
+	Interoperability (ˌɪntərˌɑpərəˈbɪləti  ; inˌtəräpˌərəbilˈətē)
+		noun
+		the ability of a system or component to function effectively with other systems or components 
+	format in American English (ˈfɔrˌmæt  ; fôrˈmatˌ)
+		countable noun
+		The format of something is the way or order in which it is arranged and presented. 
+	Spawnability
+	failure in American English (ˈfeɪljər  ; fālˈyər) 
+		countable noun
+		If something is a failure, it is not a success. 	
+	cascade in American English (kæsˈkeɪd  ; kaskādˈ)
+		If one thing cascades over another, it falls or hangs over it. 
+	cascading failure 
+		is a failure in a system of interconnected parts in which the failure of a part can trigger the failure of successive parts.
+	sensitive in American English (ˈsɛnsətɪv  ; senˈsətiv)
+		adjective
+		A sensitive subject or issue needs to be dealt with carefully 
+		because it is likely to cause disagreement or make people angry or upset. 
+	substantial in American English (səbˈstænʃəl  ; 
+		adjective
+		Substantial means large in amount or degree.
+	purchases (p'ɜːʳtʃɪs  )
+	developing (dɪ'veləp  ) 
+	substances (s'ʌbstəns  ) = nội dung, đại ý
+	conversational (k'ɒnvəʳs'eɪʃənəl  )
+	
+	colourless or US colorless (ˈkʌləlɪs  )	
+	hospitality (ˌhɑspɪˈtæləti  ; 
+	
+	courtesy in American English (ˈkɜrtəsi  ;
+		uncountable noun
+			Courtesy is politeness, respect, and consideration for others
+	
+	regular in American English (ˈrɛgjələr  ; regˈyələr)
+		đều đều, đều đặn, thường xuyên
+	
+	bankrupt (ˈbæŋkˌrʌpt 
+	adjective
+		People or organizations that go bankrupt do not have enough money to pay their debts. 
+	
+	aggressive  (əˈgrɛsɪv 
+		adjective
+		An aggressive person or animal has a quality of anger and determination that makes them ready to attack other people. 
+		
+	desperate  (ˈdɛspərɪt 
+		adjective
+		If you are desperate, you are in such a bad situation that you are willing to try anything to change it. 
+		dữ dội, kinh khủng, ghê gớm
+	work on sth. — phrasal verb with work uk ​ /wɜːk/ us ​ /wɝːk/ verb. 
+		B2 to spend time repairing or improving something
+	manner
+		The manner in which you do something is the way that you do it
+	
+	biscuit (bɪskɪt  )
+	luxury (lʌkʃəri) 
+	
+	after all = You use after all when introducing a statement
+					which supports or helps explain something you have just said.
+				  = xét cho cùng
+
+	to be bound to = nhất định, chắc chắn
+	to run a business
+	fussy in American English (ˈfʌsi  ; fusˈē)
+		cau ky, kieu cach
+			Someone who is fussy is very concerned with 
+			unimportant details and is difficult to please.
+	boutique boʊˈtik  ; 
+	noun
+	a small shop, or a small department in a store, where fashionable, usually expensive, clothes and other articles are sold 
+	
+	particularly in American English (pɑrˈtɪkjələrli  ; 
+	
+	stationery in American English (ˈsteɪʃəˌnɛri  ; 
+	
+	Pull up a chair = To sit down on a chair: to go from a non-seated position to sitting on a chair
+		Pull up a chair! The meeting's about to begin.
+
+	outbound in American English (ˈaʊtˌbaʊnd  ;  
+		adjective
+		An outbound flight is one that is leaving or about to leave a particular place. 
+		đi đến một hải cảng nước ngoài, đi ra nước ngoài
+	
+	envelope in American English (ˈɛnˈvəˌloʊp)
+	convince convince in American English (kənˈvɪns  
+	value in American English (ˈvælju  ;
+
+	competitor in American English (kəmˈpɛtətər  ; 
+	
+	competition in American English (ˌkɑmpəˈtɪʃən  ; 
+	
+	circumstance in American English (ˈsɜrkəmˌstæns 
+	attributable (ətr'ɪbjʊtəbəl  )
+	
+	calculation in American English (ˌkælkjuˈleɪʃən  ; 
+	
+	promised (ˈprɒmɪst).
+	satisfaction ('sætɪs'fækʃən  )
+	guarantee (gærən'tiː  ) 
+	
+	Stay calm  (kɑːm  )
+	 
+	recapitulate (ˌrikəˈpɪtʃəˌleɪt  ) 
+		You can say that you are going to recapitulate the main points of an explanation, 
+		argument, or description when you want to draw attention to the fact 
+		that you are going to repeat the most important points as a summary.
+		tóm lại, tóm tắt lại
+	
+	proceed in American English (proʊˈsid  
+	stressed (strest) 
+	busy (bɪzi  )
+	
+	prospective in American English (prəˈspɛktɪv  ; 
+		adjective
+			You use prospective to describe someone who wants to be the thing mentioned or who is likely to be the thing mentioned.
+	
+	purchase in American English (ˈpɜrtʃəs  ; pʉrˈchəs)
+	manufacturer (mænjʊ'fæktʃərəʳ  ) 
+	to hang up = hoân lại (không biết đến bao giờ mới làm)
+	polite in American English (pəˈlaɪt  ; pəlītˈ)
+	appropriate in American English (əˈproʊpriˌeɪt  ; 
+	appear in American English (əˈpɪr  ; əpirˈ)
+	a shout (ʃaʊt  ) = tiếng kêu
+	experience in American English (ɛkˈspɪriəns  ; 
+	occupied(ˈɒkjʊpaɪd)
+	obviously ('ɒbviəsli  )
+		adv
+	You use obviously when you are stating something that you expect the person who is listening to know already. 
+	rõ ràng, rành mạch, hiển nhiên
+	inspiring (ɪnsp'aɪərɪŋ  )
+		adjective
+			Something or someone that is inspiring is exciting and makes you feel strongly interested and enthusiastic... 
+	
+	compelling in American English (kəmˈpɛlɪŋ  ; 
+	adjective = thúc giục, thôi thúc
+	A compelling argument or reason is one that convinces you that something is true or that something should be done. 	
+		Factual and forensic evidence makes a suicide verdict the most compelling answer to the mystery of his death. 
+	axis (ˈækˌsiz  
+		trục
+	countable noun
+		An axis is an imaginary line through the middle of something	
+	Enumerate (iˈnumərˌeɪt  ; 
+		đếm; kê; liệt kê
+		1. verb
+		(transitive) 
+		to mention separately or in order; name one by one; list
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+------------------------------------------------------------------------------------------------------------------------				
+-------------------------------------------PRONOUNCIATION---------------------------------------------------------------		
+------------------------------------------------------------------------------------------------------------------------
+	
+21 consonant (phụ âm): B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, X, Z, and usually W and Y
+vowel (nguyen am): A,E,I,O,U, Y
+Voiceless Consonant: p,t,k,s,sh,ch,th (as in thing)
+Voiced Consonant: b,d,th (as in then),v,l,r,z,j
+Voiced Vowels : a, e, i, o, u, y 
+
+	"a"
+		/eı/ Long			
+			• only one vowel at the end of the word			
+			• <e> at the end, It Is Silent: made, same, take ...
+			• <ste> is followed : "waste", "haste" and "taste"
+			• <y> is follwed: play, Sunday
+			• Two Vowels Appear next to Each Other in One Syllable, the Second Vowel Is Silent and the First Vowel Is Pronounced as a Long Vowel
+			
+		/æ/ Short 
+			• monosyllable 
+			• stressed position : mad, Sam, tack			
+			• <rr> in final: "Harry", "carry" and "tarry".
+		
+		/ə/ 
+			• unstressed syllable
+		/a:/ 
+			• <r> is followed: spar /spa:/, father
+		/ɔː/		
+			• <l> is followed : "fall", "all" and "Paul". 
+			
+	"e"
+		[iː] Long
+			• only one vowel at the end of the word
+			• Two Vowels Appear next to Each Other in One Syllable, the Second Vowel Is Silent and the First Vowel Is Pronounced as a Long Vowel
+			• followed by one consonant and one vowel: evil			
+		[e] Short
+			• 
+	
+	"i"
+		[ai]Long
+			• only one vowel at the end of the word
+			• Two Vowels Appear next to Each Other in One Syllable, the Second Vowel Is Silent and the First Vowel Is Pronounced as a Long Vowel
+			• "E" is at the end of the word, It Is Silent: kite bike vine ride dime			
+			• followed by two or more consonants: child, mind
+		[i]Short
+	
+			
+	"o"
+		[oʊ] Long
+			• only one vowel at the end of the word	
+			• Two Vowels Appear next to Each Other in One Syllable, the Second Vowel Is Silent and the First Vowel Is Pronounced as a Long Vowel
+			• "E" is at the end of the word, It Is Silent: rose hope pole			
+			• followed by two or more consonants: colt, most
+
+		[ɒ] Short
+			• 
+			
+	"u"
+		[u:] Long
+			• only one vowel at the end of the word	
+			• "E" is at the end of the word, It Is Silent: tune cube cute
+		[ʌ] Short
+			• 
+			
+
+	"y"
+		[ai]
+			• one-syllable word : my by fly shy try cry
+		[i:]
+			• two-syllable word: party puppy candy bunny funny pony
+								turkey happy cherry tiny penny city
+								baby
+	"C"
+		[s]
+			• "E" or "Y is followed: cent cell cellar center ice, Cycle cyclone cypress
+		[k]
+			• "o", "u" "a," followed : country cold , cup cut curb , can cat cap, couple computer
+			
+	
+	"G"		
+		[ʤ]
+			• "E," "I," or "Y," follow
+
+		[g]
+			• "U," or "A,"  follow: gum gun gap gas garden
+
+
+---------------------------------------
+------S--------------------------------
+---------------------------------------
+	"s"	 
+		[s]
+			• khi từ tận cùng bằng các phụ âm vô thanh: /p/, /t/, /k/, /f/, /θ/		
+				P: cups stops, sleeps
+				T: hats, students, hits, writes
+				K: cooks, books, drinks, walks
+				F: cliffs, sniffs, beliefs, laughs, graphs, apostrophes (the -gh and -ph here are pronounced like a F)
+				TH: myths, tablecloths, months (voiceless th)
+		/z/
+			• khi từ tận cùng bằng các phụ âm hữu thanh /b/, /d/, /g/, /v/, /ð/, /m/, /n/, /ŋ, /l/, /r/ và các nguyên âm
+				B: crabs, rubs
+				D: cards, words, rides, ends
+				G: rugs, bags, begs
+				L: deals calls, falls, hills
+				M: plums, dreams
+				N: fans, drains, runs, pens
+				NG: kings, belongs, sings
+				Y: plays, boys, says, 
+				R: wears, cures
+				V: gloves, wives, shelves, drives				
+				THE: clothes, bathes, breathes
+				
+	"es"		
+		[ɪz]
+			• khi từ tận cùng bằng các phụ âm gió /s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/
+				C: races (sounds like "race-iz")
+				S: pauses, nurses, buses, rises
+				X: fixes, boxes, hoaxes
+				Z: amazes, freezes, prizes, quizzes
+				SS: kisses, misses, passes, bosses
+				CH: churches, sandwiches, witches, teaches
+				SH: dishes, wishes, pushes, crashes
+				GE: garages, changes, ages, judges
+---------------------------------------				
+------ED-------------------------------
+---------------------------------------
+	"ed"	
+		/ɪd/ 
+			• khi đồng từ tận cùng bằng hai phụ âm /t/, /d/ 
+				wanted (sounds like "want-id")
+				waited
+				needed
+				folded
+		/d/
+			• khi động từ tận cùng bằng các phụ âm hữu thanh b, g, v, z, th, sz, j, l, m, n, ng, r, w, y và các nguyên âm
+				played (sounds like "playd")
+				closed (the S sounds like a vibrating Z so the word would sound like "clozd")
+				opened
+				lived
+		/t/
+			• khi động từ tận cùng bằng các phụ âm vô thanh p, k, f, s, th, sh, ch, h	
+				talked (sounds like "talkt")
+				kissed (the S sound comes from the front of mouth so it would sound like "kisst")
+				parked
+				helped
+				Stopped, Laughed, Sentenced, shopped, picked, wished, crunched
+
+
+---------------------------------------			
+------TRONG AM-------------------------
+---------------------------------------	
+		từ có 2 âm 
+			Danh từ và tính từ : trọng âm ở âm tiết thứ nhất
+				PREsent, EXport, CHIna, TAble
+				PREsent, SLENder, CLEver, HAPpy	
+			Động từ và giới từ  
+				Trọng âm ở âm tiết thứ hai
+					be’gin, be’come, for’get, en’joy, dis’cover, re’lax, de’ny, re’veal				
+		từ 3 âm tiết 				
+			trọng âm thường rơi vào âm tiết thứ 3 tính từ cuối lên		
+					economy /ɪˈkɑːnəmi/ industry /ˈɪndəstri/
+					intelligent /ɪnˈtelɪdʒənt/ specialize /ˈspeʃəlaɪz/ geography /dʒiˈɑːɡrəfi/
+					
+					
+		Các từ tận cùng bằng các đuôi - ic, - ish, - ical, - sion, - tion, - ance, - ence, - idle, - ious, - iar, - ience, - id, - eous, - ian, - ity
+			trọng âm nhấn vào âm tiết ngay trước nó :
+					economic /ˌiːkəˈnɑːmɪk/
+					foolish /ˈfuːlɪʃ/
+					entrance /ˈentrəns/
+					famous /ˈfeɪməs
+					nation /ˈneɪʃn/
+					celebrity /səˈlebrəti/
+		Các từ có hậu tố: - ee, - eer, - ese, - ique, - esque , - ain 
+			trọng âm rơi vào chính âm tiết đó
+					agree /əˈɡriː/
+					volunteer /ˌvɑːlənˈtɪr/
+					Vietnamese /ˌvjetnəˈmiːz/
+					retain /rɪˈteɪn/
+					maintain /meɪnˈteɪn/
+					unique /juˈniːk/
+				
+		Các từ có hậu tố: - ment, - ship, - ness, - er/ or, - hood, - ing, - en, - ful, - able, - ous, - less 
+			trọng âm chính của từ không thay đổi
+				agree /əˈɡriː/ à agreement /əˈɡriːmənt/
+				meaning /ˈmiːnɪŋ/ à meaningless /ˈmiːnɪŋləs/
+				rely /rɪˈlaɪ/ à reliable /rɪˈlaɪəbl/
+				poison /ˈpɔɪzn/ à poisonous  /ˈpɔɪzənəs/
+				happy /ˈhæpi/ à happiness /ˈhæpinəs/
+				relation /rɪˈleɪʃn/ à relationship /rɪˈleɪʃnʃɪp/
+		
+		Các từ tận cùng – graphy, - ate, - gy, - cy, - ity, - phy, - al
+			trọng âm rơi vào âm tiết thứ 3 từ dưới lên
+				economical /ˌiːkəˈnɑːmɪkl/
+				demoracy /dɪˈmɑːkrəsi/
+				technology /tekˈnɑːlədʒi/
+				geography /dʒiˈɑːɡrəfi/
+				photography /fəˈtɑːɡrəfi/
+				investigate /ɪnˈvestɪɡeɪt/
+		
+		Danh từ ghép: 
+			Trọng âm thường rơi vào âm tiết thứ 1
+				birthday /ˈbɜːrθdeɪ/
+				airport /ˈerpɔːrt/
+				gateway /ˈɡeɪtweɪ/
+				boyfriend /ˈbɔɪfrend/
+				greenhouse /ˈɡriːnhaʊs/
+				seafood /ˈsiːfuːd/
+				toothpaste /ˈtuːθpeɪst/
+			
+		Tính từ ghép (thường có dấu gạch ngang ở giữa):
+			Trọng âm rơi vào từ thứ hai
+				bad-TEMpered
+				old-Fashioned
+				one-EYEd
+				well-DONE
+			
+
+	
+
+------------------------------------------------------------------------------------------------------------------------				
+---------------------------------------ENGLISH AT WORK------------------------------------------------------------------		
+------------------------------------------------------------------------------------------------------------------------
+	
+1)English in Work
+	https://www.youtube.com/watch?v=cJWe8BQcldI&list=PLcetZ6gSk969oGvAI0e4_PgVnlGbm64bp
+	http://www.bbc.co.uk/learningenglish/english/features/english-at-work
+	
+2) 3000 words
+
+3) copy Pronounciation for all Q&A and Strategy
+
+4) Pronounciation for s, ed
+
+------------------------------------------------------------------------------------------------------------------------				
+---------------------------------------PRESENTATION---------------------------------------------------------------------		
+------------------------------------------------------------------------------------------------------------------------
+
+4)Introducing yourself
+	
+	Phrases from the programme:
+		Hello, I don't think we've met.
+		You must be Tom.
+		I've just joined the team.
+		Nice to meet you!
+		Have you worked here long?
+
+	The one that's very, very important and that we need this afternoon?
+	
+	How are you feeling now, Anna?
+	Excited, but a bit worried.
+	I really want to make a good first impression
+	Sorry, I'm quite busy right now – I've got a big deal just coming through.
+		If something comes through, it arrives, especially after some procedure has been carried out.
+	But let's get together sometime. Um... can you do lunch tomorrow?
+	"Are you available to come to lunch with me?" In a cafe or something.
+	Mmm... something smells good, but what's going on here?
+	Anna just got a bit confused.
+	Well, never mind, it looks tasty
+		synonyms:	don't apologize, forget it, don't worry about it, it doesn't matter
+	I think that's a splendid idea
+	that sauce looks delicious.
+	Yes, it's my favourite.
+	everything has worked out well
+		have a good or specified result.
+	
+	Oh, Madame Brown, ciao, great to see you
+	Monsieur Brown. Bonjour. I'm Anna from Tip Top Trading. This is my colleague Tom.
+	Thank you for sparing the time to see us.
+	
+	No problem. Did you have a good flight?
+	
+	Well welcome to the Rose and Crown, it is small, not like one of those bars you get in your country. 
+	Can I get you a pint of beer Mr Socrates?
+	
+	You’ve got to have a pint of beer when you come to a pub.
+	
+	You’ll love it. I’ll get it. Three pints of your best beer please Mr Landlord.
+	
+	Hey Anna, I'm so pleased that we're on this trip together. It'll be nice to spend some time with you.
+	Go and enjoy some French hospitality. You've done really well today but perhaps you should keep your boss Paul in the picture.
+	
+	Quickly everybody… he’s coming out of the lift with Paul.
+	get a glass of orange juice ready.
+	morning everyone. I’m sure we’ve all known Mr Socrates 
+	
+	well, how nice English beer is.
+	Oh hello. Is it possible to speak to you in English?
+	Great. Are you the person who purchases (p'ɜːʳtʃɪs  ) plastic fruit for your company?	
+	I am. How can I help you?
+	How are you today?
+	Good thank you.
+	That’s good.
+	Hmm, lemons, interesting.
+	Well, thank you for your offer.
+	But I'm really sorry, I won't be able to
+	You see, it wouldn't be appropriate.
+	I think I've understood. Goodbye Anna
+	Yes of course.
+	could I have it in the next ten minutes please
+	Mr Ingle, would you mind not doing that please?
+	That would be awful.
+	I’m sorry to have to ask you this but you need to put it out
+	Okay, since you asked so nicely. Let's have a look
+
+	Yes, but I'm actually rather angry too.
+	Mr Lime, it's a pleasure to meet you
+	Just keep him occupied Anna, tell him how great he is. Find out what he wants
+	Now, please come this way and you can tell me what's wrong.
+	Thanks Anna, but these are big, big clients. They need someone of experience
+
+	How lovely to see you. You look absolutely... I've been looking forward to this for days!
+	Everyone is waiting in the meeting room. Come this way....
+	Everyone in Citrus Ventures is very excited about this new Imperial Lemon, so I allowed a few extras to come and watch
+	
+20)	setting an agenda at a meeting
+	There are four items on the agenda today.
+	Firstly...
+	Secondly...
+	After that...
+	Then...
+	And finally...
+	Any other business.
+	And then we can wrap up.
+
+	An office meeting has been scheduled, but Paul is running late.
+	He's asked Anna to take charge and start the meeting without him
+
+	Thank you for coming. There are five items on the agenda today.
+
+	Let's wrap up. It means 'Let's finish'.
+
+	Ooh, it's time, everyone is gathering. Thank you… thank you for coming.
+	Paul will be here soon, but he asked me to start the meeting.
+	There are... one, two, three, four items on the agenda today.
+	Firstly, the stock management systems. Secondly, plans for a team-building activity.
+	After that, the colour of our new apples and finally any other business, before we can wrap up
+
+	I'd just opened the meeting.
+	Remind me what the first item on the agenda is?
+
+	Well, that's mainly to announce (ən'aʊns  ) that we need to start developing (dɪ'veləp  ) a good stock management system so we can meet the huge demand
+	I’m expecting for these laser-curved fruits.
+	Anna, I'd like you to lead on that. 
+		to lead on = đưa đến, dẫn đến
+
+	You want me to be in charge of the stock management systems?
+		in charge (of something/someone) = responsible for something or someone
+		
+11)presentation
+	My name is…
+	After you've introduced yourself, you could say:
+	Today I'm going to... and explain. Then say:
+	I'll start by...
+	And then I'm going to move on to discuss…			
+	And finally...
+	The company has a strong track record of…
+	We're particularly proud of…
+	The Imperial Lemon's key strengths are…
+	
+	she's about to present sth to sone
+	This must not go wrong.
+	How are you feeling today Anna?
+		Scared! I want to do really well. If I mess up and Citrus Ventures doesn't place an order, I'll be so upset.
+	You're well prepared, that's the main thing. Explain clearly how your presentation will be organised.
+	Everything will be fine. I feel relaxed now.
+	How lovely to see you. You look absolutely... I've been looking forward to this for days!
+	Everyone is waiting in the meeting room. Come this way....
+	Everyone in Citrus Ventures is very excited about this new Imperial Lemon, so I allowed a few extras to come and watch
+		extra = nguoi phu
+
+	Today I'm going to... Today I'm going to present our revolutionary, new Imperial Lemon. 
+	I'll start by telling you a bit about Tip Top Trading and some of the exciting new developments at our company. 
+	And then…I’m going to move on to explain how the Imperial Lemon is designed and what makes it so revolutionary. 
+	And finally, you will all have a chance to see it close up for yourselves and ask questions. So, let's begin. 
+		
+	This picture shows...
+
+	now she's got to get through the rest of the pitch 
+		pitch = any of various similar substances (s'ʌbstəns  ) = nội dung, đại ý
+
+	Try to remember the key points you wanted to share, and give them one by one.
+		If you can, give some facts that support each point
+
+	but try not to bark out information like a robot.
+	Look people in the eye, slow down and try to be more conversational (k'ɒnvəʳs'eɪʃənəl  )
+
+	(more conversationally) Tip Top Trading is growing fast – our number of clients doubled last year. 
+	This is because our company has a strong track record of reliability and because, thanks to new technology, 
+	our fruits are more and more convincing. Our bananas have won awards for being the most authentic-looking fruits in Europe. 
+	We are very happy that Citrus Ventures is already among our clients and we hope to build on that by offering you more exciting new fruits. 
+	Let me share with you our latest product: (sound of unzipping of a bag) the Imperial Lemon.
+	(impressed murmur from the audience)
+	The Imperial Lemon's key strengths are its design and flexibility. It is made with revolutionary faux-orange-premium, laser-curve-definition technology... (fade out)
+
+	…so thank you for your time, I hope you're impressed with our Imperial Lemon.
+	Fantastic Anna, fantastic!
+	Good work. Although, I must say, Mr Lime seems just as excited about Anna as he is about the lemons
+
+03)Making suggestions is easy
+	Phrases from the programme:
+		Can I make a suggestion?
+			Yes, please do!
+		Why don't you try...?
+			I did. It isn't
+		Have you tried asking your colleagues?
+			I did. They haven't.
+		Maybe I could do a big office search for you...?
+		How about looking through your rubbish bin to see if you threw it away by mistake?
+			I don't do silly things like that!
+		I have an idea!
+		All very sensible suggestions Anna, thank you.
+		Good thinking Anna!
+	looking very worried. 
+	What's wrong? 
+	And will Anna have any suggestions that might help?
+	The one that's very, very important and that we need this afternoon?
+	We've lost everything!
+	I had it on a USB stick
+	but the stick has vanished!
+		to vanish = to disappear suddenly
+	now is your chance to help them find solutions to the problem
+	No, it was taking up a lot of space
+		to take up = choán, chiếm
+	There are confidential documents in this office – non-staff are not allowed to see them
+	Why don't you drink up that nice tea?
+	You emailed it to me to proof-read
+		to proof-read = đọc và sửa bản in thử	
+	I stirred my tea
+	I have a meeting right now! I'm afraid I'm going to have to go
+	I've made my mind up about you anyway
+		to make up one's mind = quyết định, nhất định
+	I suppose you'd like to know
+	we need someone who can think on her feet and who is a first-rate people person.
+		to think on your feet. › to think and react quickly, esp. having good answers ready
+	Someone who sees solutions, not problems	
+
+27)	the best way to deliver bad news
+	I've got to give it to you straight
+	The outlook is gloomy
+		gloomy = tối tăm, u ám, ảm đạm
+	I've got to announce a profit warning
+	
+	Quickly everybody… he’s coming out of the lift with Paul.
+	get a glass of orange juice ready.
+	 morning everyone. I’m sure we’ve all known Mr Socrates 
+	 and today he’s here to say hello.
+		calm = êm đềm, lặng gió
+		
+	Hey, you got me a new room, it was great
+	
+	Everyone, shall we gather round and hear what Mr Socrates has to say? Please.
+	
+	Don’t you think I should be sitting in the big chair?
+	
+	I gotta give it to you straight. 
+		straight (adj) = nói thẳng
+	Things ain’t looking good, in fact the outlook is gloomy. 
+	The global recession has led to a meltdown in the plastic fruits sector.
+		recession = (kinh tế) tình trạng buôn bán ế ẩm; cuộc khủng hoảng kinh tế ngắn kỳ
+		meltdown = The meltdown of a company, organization, or system is its sudden and complete failure.
+		to lead to = dua den
+	And I’ve got to announce a profit warning. 
+	We just ain’t selling enough of these bananas, oranges and lemons to make any money.
+	so, this calls for action. I’m going to have to
+	
+	
+	I’m not sure what he’s talking about but it sounds bad.
+	
+	I’ve been a loyal employee, I couldn’t face being unemployed.
+		loyal = trung thành, trung nghĩa, trung kiên
+	I’m not talking about redundancies yet.
+	
+	I think you’re gonna need some help with this, so I’m bringing in my best marketing executive, Rachel. 
+	What she doesn’t know about selling to Europe, you don’t wanna know.
+	She’ll be here in a few weeks’ time.
+	
+	She’ll want the best – the best tea, coffee, the best team.
+	I’ll expect improved results and profits
+	If not your necks will be on the line 
+		to put one's neck on the line = to put oneself at great risk
+		“Your necks will be on the line” – 
+		he means their jobs will be at risk if things don’t improve. 
+		It’s a worrying time for Tip Top Trading
+	We’d better get to work.
+	
+	A little nervous. But I’m going to try my best to make sure this new strategy works.
+	
+	Lemonade is a colourless sweet fizzy drink. A drink that is made from lemons, sugar, and water and is not fizzy can also be referred to as lemonade. 
+	
+	show him some true English hospitality. How about it?
+
+	But before the real work begins it’s time for him to enjoy 
+	some good English hospitality at the pub, 
+	courtesy of the team from the London office
+		courtesy = sự lịch sự, sự nhã nhặn
+	
+28)telling your Boss to keep the conversation professional
+	It's not appropriate to talk like that
+	Could we change the subject, please?
+	Can we keep our conversation professional, please?
+	
+	Well welcome to the Rose and Crown, it is small, not like one of those bars you get in your country. 
+	Can I get you a pint of beer Mr Socrates?
+	
+	You’ve got to have a pint of beer when you come to a pub.
+	
+	You’ll love it. I’ll get it. Three pints of your best beer please Mr Landlord.
+	Denise, are you OK getting your own? I’m a bit short of cash
+	
+	Anna said she would be along soon.
+	She had some work to finish.
+	She’s such a hard worker.
+	
+	Anna! Our best worker. Get Anna a drink.
+	Anna, come over here, let’s talk.
+	
+	So what are we talking about?
+	
+	What a loser. I can tell he’s all talk and no action.
+	
+	OK thanks. Erm, Mr Socrates I don’t think it’s appropriate to talk like that,
+	could we change the subject please?
+	
+	He’s out of order. I think he’s saying too much.
+	Ask him to keep the conversation professional.
+	Erm, Mr Socrates, thank you but can we keep our conversation professional.
+	There’s a lot to discuss about our European market strategy.
+	
+	Yeah, right, absolutely right.
+	Anyway, you’re gonna have to lead this one not that Tom guy
+	
+	Email them to me and I’ll check them over tomorrow.
+		check someone over = to examine someone to find out whether there is anything wrong with them
+		
+	Sometimes conversations with your boss can get too personal
+	but I think Anna’s got the hang of keeping things professional
+	
+	So Anna seems to be Mr Socrates’s favourite team member 
+	
+	
+31)what to say when you need to develop a strategy for your business.
+	We've got to compete on price.
+	We need to price our rivals out of the market.
+	We need to corner the market.
+	We need to build good relationships with our customers
+
+	what's that? Anna is that you? And is that you Tom?
+	Very impressive 
+	
+	we need a clear strategy…
+	and that's why I've put you in charge
+	
+	I've a feeling Paul hasn't a clue – that's why he wants you to come up with the ideas.
+		clue = đầu mối; manh mối
+		to come up = được nêu lên
+		
+	we need to build good relationships with our customers.
+	Talk to them regularly, send them gifts… go and meet them face to face.
+		regularly = đều đều, đều đặn, thường xuyên
+
+
+9)disagreeing
+	Well, I'm not so sure about that...
+	I see your point but I actually think...
+	
+	There is a lot of disagreement going on
+	Ideas please!
+	Why don't we
+	We could even do that for all our regular clients
+	That would be a big risk.
+	We'll be bankrupt!
+		bankrupt=adjective
+			People or organizations that go bankrupt do not have enough money to pay their debts. 
+	And don't be aggressive and give your reasons too, or you'll upset Denise again!
+	But people might think there's something wrong with our lemons and that we're desperate to get rid of them.
+		desperate 
+			adjective
+			If you are desperate, you are in such a bad situation that you are willing to try anything to change it. 
+	I like that idea. Good: 20% off for all regular clients just for this month
+
+	
+14)Giving feedback
+	I'm a little bit concerned about...
+	You need to work on...
+	Perhaps you should think about...	
+		
+
+	I think you need to work on your telephone manner.
+		work on sth. — phrasal verb with work uk ​ /wɜːk/ us ​ /wɝːk/ verb. B2 to spend time repairing or improving something
+		manner = The manner in which you do something is the way that you do it
+	It means the way you talk on the phone is not good enough and you have to improve it – to work on it to make it better.
+	But, look, I'll help you if you like. I'm a bit of an expert on the phone. I'll give you some lessons.
+	Thank you Denise, that's very kind.
+	he explained to Anna there was a problem and that she needed to improve some things
+
+
+18)writing an email
+	Dear Mr Lime...
+	I hope you are well.
+	I am writing regarding...
+	Please could you confirm...
+	Best wishes.
+
+	Paul is walking towards her, eating a biscuit (bɪskɪt  ), he looks a bit bothered.
+	Now that's not really the best way of writing an email to a client, is it?
+	Please could you re-send your message to Mr Lime, using actual words that make sense
+	There! I'd better get it checked before I send. Denise?
+
+	Dear Mr Lime, I hope you are well. I am writing regarding your request for luxury (lʌkʃəri) boxes for the Imperial Lemon Delivery.
+	We will indeed be able to supply them.
+	Please could you confirm that you want 300.
+	Best wishes, Anna.
+
+	Nothing. It's none of my business.
+	You're not ever going to go to lunch with Mr Lime are you? I mean, in a non-business way
+
+19)explaining a misunderstanding
+	I think there's been a misunderstanding.
+	There's been a bit of a mix-up.
+	Let me explain what happened.
+
+	it's a chilly start to the day at Tip Top Trading
+		chilly = cold
+	it's so cold in here.
+	The window was left open overnight
+	it must've fallen off my desk
+	I would like your ideas on our stock management system for our new laser-curve fruit range, 
+	so we know we can keep up with demand. 
+	Please write me a couple of pages of suggestions and leave it on my desk. 
+	I'll be back this afternoon.
+
+	There's been a bit of a mix-up.
+	Anna: But what misunderstanding? What mix-up?
+	Narrator: You could also use:
+	Let me explain what happened...
+
+	And Tom, your ideas are still welcome of course. Thanks.
+
+	Oh, I'm not bothered. I've still got some great ideas in my head anyway
+		anyway = dầu sao chăng nữa
+
+------------------------------------------------------------------------------------------------------------------------				
+---------------------------------------ORDER & BOOKING------------------------------------------------------------------		
+------------------------------------------------------------------------------------------------------------------------
+
+17)placing an order
+	I'd like to place an order for...
+	We're going to need...
+	Could you send...
+	Could we also have...
+	When can we expect to receive them?
+
+	Old Slimy Limy, he must be absolutely desperate to get you to have lunch with him – even after your cruel rejection. Here, I'll answer for you.
+		desperate(adj): dữ dội, kinh khủng, ghê gớm
+
+	You'd better phone back Mr Lime to confirm he can have his boxes!
+	
+25)booking a hotel room
+	Hello, I'd to check availability and prices for a room please.
+	Does the price include breakfast?
+	Are there any business facilities such as internet and wi-fi?
+	I'd like to go ahead and make the reservation please.
+	
+	This is something you can't get wrong
+	
+	Look for a five-star hotel. He is a five-star guest after all
+		after all = You use after all when introducing a statement
+					which supports or helps explain something you have just said.
+				  = xét cho cùng
+	
+	Give him a call, mention my name.
+	You're bound to get a special rate.	
+		to be bound to = nhất định, chắc chắn
+		
+	For three nights from tonight. Your best room please!
+	I wondered if you could offer me a special rate?
+	his friend runs the hotel
+		to run a business
+		
+	Oh that would be perfect. In that case
+	, I'd like to go ahead and make a reservation please.
+	
+	He's a particularly fussy man
+		fussy = cau ky, kieu cach
+				Someone who is fussy is very concerned with 
+				unimportant details and is difficult to please.
+
+	A lovely little boutique hotel, just round the corner. I've booked a room with a view.
+	Err yeah. That's all they had, actually… honest!
+	
+	
+	
+33) booking a flight & business trip
+	What's Tom like?! Hopefully he'll prove a useful business partner for Anna on the trip to France. 
+	Here's a reminder of some of the questions you may be asked when booking a flight…
+		What's the outbound and return date?
+		Do you want to fly business or economy?
+		Do you want a fixed or flexible ticket?
+		Would you like a window or aisle seat?
+		Have you got a frequent flyer number?
+	
+	Paul, the boss, is sending Anna and Tom on a business trip to France. 
+	He wants them to clinch the deal with a company interested in buying their Imperial Lemons. 
+	But has Tom got more than business on his mind?
+	
+	Yes but make sure you get that contract signed. We need the business.
+	Are we staying overnight?
+	There's no money for that – just get there and come straight back.
+	Oh and could you bring back those nice French biscuits that have in the duty-free shop?
+	
+	Anna, we're off on holiday together are we?!
+	But I've got to book the flights online, can you help me please?
+	
+	It's not my thing. I'm sure Denise will help. I need to go and pack for this trip.
+	
+	I thought you'd be pleased to go with Tom, after your time in the stationery cupboard with him!
+	
+	I'm worried about booking the flights online. I usually book flights at a travel agent's.
+	
+	So where shall I begin?
+	
+	Pull up a chair = To sit down on a chair: to go from a non-seated position to sitting on a chair
+		Pull up a chair! The meeting's about to begin.
+	
+	What is the outbound date?
+		Going out tomorrow, back tomorrow.
+	
+	Flexible or fixed?
+		A flexible ticket means you can change your flight but a fixed one means you can't – and that's cheaper so we'll choose that one.
+		I'll book you on the 8am flight from Heathrow and flying home at 6pm. I just need to type in your full names now and select your seats.
+	Window or aisle?
+		A seat by the aisle or by the window?
+	Is there any chance I could sit in the aisle seat?
+	
+	what do you think of my sunglasses?
+		Lovely Tom
+			
+	
+
+	
+	Come on we need to get a taxi. Taxi! Taxi!
+	
+	I think we should sit down and discuss business
+	Yeah, yeah, good idea.
+	
+	Well, I guess we're just going to have to stay here for the night. I'll sort out a hotel.
+	
+	Tomorrow morning?! What are we going to do until then?
+
+	Anna, take a deep breath… it'll be ok. Let's go and get a drink and we'll work things out
+	
+	Hey Anna, I'm so pleased that we're on this trip together. It'll be nice to spend some time with you.
+	Go and enjoy some French hospitality. You've done really well today but perhaps you should keep your boss Paul in the picture.
+	
+	
+------------------------------------------------------------------------------------------------------------------------				
+---------------------------------------NEGOTIATION---------------------------------------------------------------------		
+------------------------------------------------------------------------------------------------------------------------
+	
+30)	negotiating a deal with a client
+	What kind of price are you willing to pay?
+	I don't think we can go that low.
+	If you buy more stock I can offer you a bigger discount.
+	I'll meet you halfway.
+	
+	What does the company in France agree to buy from Tip Top Trading
+	Yes, we have plenty in stock. They're £4 per unit… They are good quality ones…
+	Well, thanks for calling back. Bye.
+	but they don't want to place an order. They say we're too expensive.
+	he has won a Pear Salesman of the Year award so he must be doing something right.
+	
+	I owe you one Anna
+	
+	Come on you two. Get a move on. Europe is waiting for us! 
+	
+	to call that French company back and ask them what kind of price they are willing to pay.
+	
+	If they want a bigger discount, tell them they will have to buy more stock.
+	More stock for bigger discount.
+	And if you still can't agree a price, tell them "I'll meet you halfway".
+		Halfway on the price
+	Thanks Tom. I'm really impressed
+	
+	Can you come over here to the stationery cupboard and get an envelope from the top shelf for me?	
+		to come over = vượt , băng 
+		
+32) negotiate a deal and convince someone to do business.	
+	Excellent work Anna! I can see why she's got the job now. But will her sales tactics pay off? 
+	Let's remind ourselves of some of the great lines that Anna used in trying to resolve a tricky sales deal…
+		I'm sorry to hear you're not happy with our price.
+		Tip Top Trading prides itself on quality products and good value for money. You are a valued customer and your business is very important to us.
+		We can match the price of our competitors.
+	
+	but now they claim they've been ripped off!
+		to claim = If you say that someone claims that something is true, you mean they say that it is true but you are not sure whether or not they are telling the truth
+	
+	price out of the market
+		To force competition out of business by offering lower or discount prices. 
+			ex: Supermarkets are trying to price farmers' markets out of the market by offering lower prices.
+			
+	see if you can offer a better deal
+	
+	if this goes well, it might lead to more contracts
+	
+	to be down to
+		to be attributable to (a particular factor or circumstance).		
+			ex: it's down to you now to make that call.
+				he claimed his problems were down to the media
+	
+			If something is attributable to an event, situation, or person, it is likely that 
+			it was caused by that event, situation or person. 
+	
+	Yes, well. I thought we were doing good business and then another company called me and offered me a much better deal.
+	Yes, I understand. I’m sorry to hear you're not happy with our price… but hopefully we can sort something out?
+	You are a valued customer and your business is very important to us… and we would love to see our Imperial Lemons on display in the restaurants and shops of France
+	
+	So, I've done some calculations and we can offer you a better price.
+	
+	I see. That's good to hear but
+	
+	
+
+34)	clinching the deal
+	to clinch = giải quyết, thanh toán (một vấn đề...); ký kết (một hiệp ước...)
+	
+	Good work Anna…oh and Tom too. The contract is signed but now you have to deliver what you've promised (ˈprɒmɪst).
+	There are many ways to clinch a deal; here are some of the phrases Anna used…
+		Thank you for sparing the time to see us.
+		Each lemon comes with a satisfaction ('sætɪs'fækʃən  ) guarantee (gærən'tiː  ) - I know you won't be disappointed (d'ɪsəp'ɔɪntɪd).
+		I would be grateful if you could just sign the contract.
+		Thank you. It was a pleasure doing business with you.
+	
+	So it's been a successful day. It's time for Tom and Anna to fly back to London and tell Paul the good news… or is it?
+	
+	Hello again. Anna and Tom are on a very important business trip to try and sign a deal to sell their plastic fruit to a company in France. 
+	The company has received a better offer so Anna needs to convince  (kənvɪns  ) them that Tip Top Trading's lemons are best. Are you feeling confident  (kɒnfɪdənt  ) Anna?
+	
+	You'll be fine. Stay calm  (kɑːm  ). They'll be pleased you've taken the time to fly out and see them – but tell them you're grateful for their time and recap what you told them on the phone
+		grateful = biết ơn
+		recapitulate (riːkəpɪtʃʊleɪt  ) = You can say that you are going to recapitulate the main points of an explanation, 
+											argument, or description when you want to draw attention to the fact 
+											that you are going to repeat the most important points as a summary. 
+	
+	So, we really feel that we have a product that you'll be proud to display. And to get this fantastic price you just need to place an order of 10,000.
+	
+	Each lemon comes with a satisfaction guarantee. I know you won't be disappointed.
+		disappointed = thất vọng
+		
+	Hmm. It sounds good. OK, I think you have a deal.
+	Good work Anna. Don't forget to ask him to sign the contract and tell him when he can expect the order to be delivered.
+	OK. I would be grateful if you could just sign the contract. We'll get the lemons to you as quickly as we can. Tom, do you have a pen?
+	
+	No problem. I have a pen. There you go.
+	
+	Thank you. It was a pleasure doing business with you. We'll get those lemons to you in two weeks' time
+	
+	It's good news – you've closed the deal and the contract is signed.
+	We need to proceed with the order as quickly as possible.
+	And say, I'm committed to getting the order delivered on time. But if you need help, ask for it.
+	
+	
+------------------------------------------------------------------------------------------------------------------------				
+---------------------------------------KEEP RELATIONSHIP, COMPLAIN, APPOLOGIZE-----------------------------------------		
+------------------------------------------------------------------------------------------------------------------------
+
+15)Phone
+
+	Oh, sorry, I'm so stressed (strest) by all this
+	"I'm really sorry, he's not available at the moment. Can I take a message?" 
+	Or: "I'm afraid he's busy (bɪzi  ), shall I ask him to call you back?"
+
+	"Thank you for calling, goodbye." 
+	Oh no, I'm all nervous now.
+	Forget the lemons Anna! The reason I want to see you is more of a personal nature
+	Can I call you back? I'm afraid I'm a bit busy at the moment...
+
+	I'll answer. Hello, Tip Top Trading, Anna's phone... no, this is Denise speaking, Anna's busy at the moment. 
+	Can I take a message?... Yes... right.... I'll pass that on to her then… thank you for calling. Goodbye.
+	
+	hello, is that Monsieur Brown?
+	
+	This is Anna… from Tip Top Trading. I was sorry to receive your message.
+	
+	He's not. Actually Paul, Tom and I are going to stay in a hotel tonight… Hello? Hello? Oh, I've lost the signal, he's gone.
+	Never mind Anna. I think he got the message. Another drink?
+	
+	
+32) making a cold call to a prospective client
+
+	cold call
+		Cold calling is when you call prospective clients when they’re not expecting you to, to ask them something or to sell them something. I’m very good at calling people
+		
+
+	My name is Anna. Can you spare a few minutes of your time?
+	I’d like to tell you about our great new laser-curved fruit
+	How much plastic fruit do you buy?
+	Thank you for your time. We hope to hear from you soon.
+	
+	He’s flying back to America leaving Tip Top Trading’s London team trying to work out how best to focus their business on the European market.
+	
+	I had to go to the airport (eəʳpɔːʳt  ) with Mr Socrates to see him off.
+	We had a good chat in the taxi and he said some very positive(pɒzɪtɪv  ) things.
+	Oh yes. Like what?
+	well, how nice English beer is.
+	
+	what I’m thinking is we put the feelers out – do some cold calling, see what people are buying at the moment.
+	to put out = sản xuất ra
+	feeler = lời thăm dò, lời ướm ý
+	
+	Track down some potential clients in Europe, see what they’re buying now, see what they want in the future
+		to track down = theo dõi và bắt được, theo vết mà bắt được
+	
+	Oh hello. Is it possible to speak to you in English?
+	
+	Great. Are you the person who purchases (pˈɒkjʊpaɪd) plastic fruit for your company?
+	
+	I am. How can I help you?
+	
+	Yes, can you spare a few minutes of your time? I want to sell you some laser-curved fruit.
+	
+	OK. Erm… hello my name is Anna. How are you today?
+	Good thank you.
+	That’s good. I’d like to tell you about our great new laser-curved fruit.
+	Oh yes.
+	Our company is called Tip Top Trading and we are the UK’s number 1 plastic fruit manufacturer (mænjʊfæktʃərəʳ  ) – and well, we’re so proud of our fruit that we’ve decided to let the rest of Europe enjoy it too.
+	Very good Anna!
+	We make our fruit using laser-curved technology. In fact we’ve just launched our best product ever, the Imperial Lemon – it looks so real you want to squeeze it.
+	Hmm, lemons, interesting.
+	so thank you for your time. I hope you may consider us when you next purchase some plastic fruit.
+	We will certainly consider your company.
+	Well we hope to hear from you soon.
+	
+	if that’s what you think then you can 
+	
+	They’ve hung up on me
+		to hang up = hoân lại (không biết đến bao giờ mới làm)
+		
+16)politely refusing
+	Thank you for your offer. But I'm really sorry, I won't be able to.
+	I'm afraid it is against company policy…
+	It wouldn't be appropriate.
+	With regret, I'm going to have to say no.
+
+	Hang on, let me write it down... why do all the pens keep disappearing?
+
+	Say it's against company policy to have non-business lunches with clients
+	It wouldn't be appropriate. So, with regret, I'm going to have to say no.
+
+	Well, thank you for your offer. But I'm really sorry, I won't be able to
+	I'm afraid it's against company policy to have non-business lunches with people.
+	You see, it wouldn't be appropriate. So, with regret, I'm going to have to say no.
+	 
+	I think I've understood. Goodbye Anna
+
+	
+06)offering help
+	Phrases from the programme:
+		Is there anything I can do?
+		Let me help.
+		Can I give you a hand?
+		Give me a shout if you need anything.
+			a shout (ʃaʊt  ) = tiếng kêu
+		I have an idea!
+		
+	I’ve got two meetings scheduled at the same
+		time with two extremely important clients. I can't do them both at once!
+	Let me help.
+	Thanks Anna, but these are big, big clients. They need someone of experience
+		the purple ones are so much more powerful
+			purple one = nguoi gian du
+
+	Just keep him occupied(ˈɒkjʊpaɪd) Anna, tell him how great he is. Find out what he wants
+		to occupy = bận rộn với việc gì
+	Yes, but I'm actually rather angry too.
+	Mr Lime, it's a pleasure to meet you
+	Now, please come this way and you can tell me what's wrong.
+	But Mr Lime is obviously upset about something. 
+		What is it? 
+		And how will Anna deal with the problem? 
+		Let's hope it doesn't end in disaster!
+		
+22)making polite requests
+	Would you mind not doing that please?
+	I'm afraid it's against company policy.
+	I'm afraid it’s not permitted.
+	Sorry to have to ask you this but…
+	
+	he might be a bit aggressive.
+	I’d be most grateful if you could give me some	
+	Smoking inside a public building is illegal – it’s against the law
+	It’s dangerous too - you’ve got to do something about this.
+	You need to extinguish your cigarette… please
+		I’ll stub it out… as you asked so nicely.
+			to extinguish = to stub it out
+	I’m sure your team wouldn’t like to see you breaking the law and besides, it could cause a fire.
+	That would be awful.
+	Have you been smoking?
+	You smell of cigarette smoke. Look, I know you’re under pressure – but smoking in the building is not permitted.
+	We take this very seriously. You had better step in to my office and we’ll talk about this.
+	
+	Mr Ingle, would you mind not doing that please?
+	You need to give your reasons. Say, ‘I’m afraid it’s against company policy’. Go on you can do it.
+	I’m afraid it’s against company policy.
+		And… it is actually against the law to smoke here… and… it’s not a nice smell, is it?
+	I’m sorry to have to ask you this but you need to put it out
+		to put it out: nem no di		
+	I'm going to send you a very strong text message
+	
+5)polite requests	
+	Phrases from the programme:
+		I was wondering if you could do something for me...
+		Would you be able print out a file for me?
+		Could I have it within ten minutes please?
+		Could you possibly help me with the printer?
+		Would you mind writing your email later?
+
+	Everything's still so new to me.
+	I keep needing to ask people for help!
+
+	I was wondering if you could do something for me?
+	Yes of course.
+
+	could I have it in the next ten minutes please
+	Could you possibly send me the file?
+	Would you mind sending me the file?
+	Okay, since you asked so nicely. Let's have a look
+	I've almost had enough! I get treated like I'm some kind of servant!
+
+asking for help
+	I would be most grateful if you could give me some help.
+	Please could I ask you for some advice?
+	I know you're busy but could you spare me a few minutes of your time please?
+
+	she’s done really well although I don’t know what experience she’s got
+	
+	Oh of course. Yeah, you deserve it.
+	
+	I’m a little nervous about leading this strategy thing 
+	and I would be most grateful if you could give me some help… please?
+	Err, Denise, I know you’re busy but could you spare a few minutes of your time please?
+		Of course Anna. Why didn’t you say, I’d be delighted
+			delighted = vui mừng, vui sướng
+		Yes of course… although I don’t know if I’ll be much use!
+		Of course Anna, always happy to help you.
+	I’m very grateful for this opportunity but I’m a little unsure of where to start		
+	I’ve lost count of the number of projects I’ve lead over the years.
+
+	Calm down Anna. You’ll be fine. The first thing you need to do is to look at 
+	
+	to draw up an action plan of tasks you need to do 
+	
+	If you approach him in the right way he won’t bite your head off!
+	I suppose I should go and see him
+	
+	you’re smarter than you look
+	…too late
+	
+26)complain.
+	Let’s remind ourselves of some of the phrases you can use when you need to complain:
+	I’m very disappointed with your service.
+	The standard of service is not good enough.
+	The room I booked did not meet my expectations.
+	And to get things sorted you could say:
+	I would like this matter resolved as quickly as possible.
+	Or:
+	I would like to cancel my reservation and get a full refund.
+	
+	It’s his hotel room. He doesn’t like it.
+	The bed’s too soft, too small and it’s a single room not a twin room.
+	
+	Oh no, he insists on a twin – something to do with business partners he says
+	He says he wanted freshly squeezed orange juice for breakfast, not the stuff out of a carton.
+		squeezed = ép
+
+	We can’t afford to upset Mr Socrates
+		can’t afford to = không thể để 
+	I really think you need to sort out this mess.
+	
+	This isn’t good enough. My colleague has made it quite clear that the room did not meet our requirements 
+	and I would like you to resolve this matter as quickly as possible or I will have to cancel our reservation.
+	Alright, I’d like to speak to your manager please. Really!
+	
+6)Apologising	
+	Phrases from the programme:
+		I'm really sorry to hear that.
+		That's totally unacceptable.
+		It must have been very inconvenient for you.
+		You have my word that we will sort this out.
+		And we could include some of our latest-edition imitation oranges to make up for the inconvenience.
+			latest-edition = xuất bản
+			imitation = vật mô phỏng, vật phỏng mẫu
+		I promise you, it won't happen again.	
+		
+	this is serious
+	I'm really sorry to hear that, Mr Lime.
+	What on earth am I going to do with 800,000 plastic pineapples?	
+	I didn't even have anywhere to put them - and pineapples are so much bigger than grapefruit!
+	Oh! Well, that would be nice!
+	Excellent work and excellent words.
+	Well, it's a bit of a secret, but you're a trusted client, so I think I can tell you...
+	Go on...
+		noi di
+	We're about to unveil a new Imperial Lemon.		
+		to unveil = tiết lộ
+	Maybe we could present it to you more formally in a couple of weeks, when it's ready for release...?
+	Sounds perfect.
+	You would be the first to see it!
+	Excellent. Thank you, er... Anna, isn't it?
+	A very pretty name.
+	Anyway, Mr Lime, we'll fix this grapefruit problem for you, and I promise you, it won't happen again.
+	Well I look forward to working with you.
+	
+8)Checking information
+	for checking information.		
+		I just want to make sure that...
+		Could you possibly clarify...
+		I just want to check...
+		Just to be absolutely clear...
+		One thing I wasn't sure of was...
+	as a result of some embarrassing mistakes in deliveries
+	So, Paul is talking to key customers to see if they've got what they needed:
+		I just want to check you're happy with the grapes?
+	Ya, yah, I just want to make absolutely sure we get the order right for you and have the correct number of fruit...
+	Brown shoes don't look right on him! 
+		He's not a brown shoe sort of person
+	Anna has to go down to the warehouse, where the products are prepared for delivery.
+	Apparently he's not very friendly! He might not like me asking lots of questions!	
+		Apparently = You use apparently to indicate that the information you are giving is something that you have heard, but you are not certain that it is true. 
+	Yes, sorry to bother you,
+	Of course, but because we've had problems, we need to make absolutely sure that all deliveries are correct.
+	Great, and just to be absolutely clear, you sent the soft mangos, not the plastic ones?
+	Good. One thing I wasn't sure of was whether we had enough yellow bananas in stock 
+	Okay, I'll just write that down. Thank you Mr Ingle. By the way, I like your shirt
+	
+38) maintaining good customer relations
+	
+	
+	Hello I'm Anna from Tip Top Trading. How are you today?
+	I hope you have received our order and are happy with it.
+	We do hope you are pleased with our service and that you may use us again.
+	Do you have any questions you may want to ask?
+	
+	Oh that's good. Erm… we do hope you are pleased with our service and that you may use us again.
+	We certainly will. Thank you.	
+	Do you have any questions you may want to ask?
+	Very funny Tom. They won't ask that!
+	
+------------------------------------------------------------------------------------------------------------------------				
+---------------------------------------APPRAISAL---------------------------------------------------------------		
+------------------------------------------------------------------------------------------------------------------------
+
+	
+
+10) working long hours
+Phrases from the programme:			
+	Burning the candle at both ends
+		to exhaust oneself, esp by being up late and getting up early to work; to work extremely or excessively hard; to work too hard for good health or peace of mind.
+	Doing overtime.
+	Putting in the hours.
+		"Putting in long hours" on a job or a project means working for a long time on it, or working for a long time each day.
+	Burning out.
+		If you burn yourself out, you make yourself exhausted or ill by working too hard
+		
+	Anna, you're really burning the candle at both ends
+	Yes, I'm putting in the hours to make sure my presentation is perfect.
+	And if you don't mind me saying so, you might burn out; which means you are working so hard that you might get very tired and run out of energy.
+	I'm not burning out. I'm full of energy. I just need to finish this bit...
+	Have you spent the night asleep at your desk Anna?
+	Most people get their work done within office hours and anyway, we don't pay overtime here
+	I charmed them
+		to charm = làm mê hoặc, dụ
+	I bet he actually spent hours preparing he just can't admit it
+	maybe you're right. I can't think clearly anymore, I'm so tired
+	I'll end up trying to sell bananas instead of lemons
+
+7)giving praise
+ for giving praise.
+	Well done.
+	You were in a difficult situation and you handled it well.
+	Great job. I'm really impressed.
+	
+	Perhaps Paul has found out about yesterday's unhappy clients
+	Mrs Kumquat received a delivery of imitation bananas that were purple, not very convincing
+	Were you responsible for these errors?
+	Look, mistakes happen. But it seems that Mrs Kumquat left our offices even angrier than when she came in and she says she will never use Tip Top Trading again.
+	I tried my best
+	to 'stop being such a miserable old witch'.
+		she'd been very rude to me.
+	You were in a difficult situation and you handled it well. 
+		You remained calm, friendly and professional. So, great job. I'm really impressed. I'm going to…
+	I want you to take charge of the Imperial Lemon presentation
+		to take charge of = assume control or responsibility
+	Tom, if you speak to a client like that again there will be disciplinary action
+		disciplinary(adj) = (thuộc) kỷ luật; để đưa vào kỷ luật
+	Mrs Kumquat was so angry she even emailed Mr Socrates. Ok, that’s it
+
+	Good work.
+	All very sensible suggestions Anna, thank you.
+	Good thinking Anna!
+
+	we need someone who can think on her feet and who is a first-rate people person.
+		to think on your feet. › to think and react quickly, esp. having good answers ready
+	Someone who sees solutions, not problems	
+
+	That's a nice touch Anna, well done!
+	
+	really show Paul we are his best employees.
+	
+	So it's been a successful day. It's time for Tom and Anna to fly back to London and tell Paul the good news… or is it?
+	
+	Tom, that's amazing!
+	
+	No Anna! I mean keep him informed. It's always a good idea to keep the boss updated on what's going on – he is the boss after all.
+	
+	Denise, you're amazing
+	
+	Anna are you happy about what to do next?
+	
+	Good luck!
+	
+	Come and give me a hug. Opps!
+	
+	Anna said she would be along soon.
+	She had some work to finish.
+	She’s such a hard worker.
+	
+	Excellent work and excellent words.
+	Sounds perfect.
+	Excellent. Thank you, er... Anna, isn't it?
+	A very pretty name.
+	I’ve been a loyal employee
+	
+	I think you’re gonna need some help with this, so I’m bringing in my best marketing executive, Rachel. 
+	What she doesn’t know about selling to Europe, you don’t wanna know.
+	She’ll be here in a few weeks’ time.
+	
+	Anna, I'd like you to lead on that. 
+		to lead on = đưa đến, dẫn đến
+
+	You want me to be in charge of the stock management systems?
+		in charge (of something/someone) = responsible for something or someone
+		
+37)struggling to work with someone
+	Dealing with difficult staff
+	Mr Jaff's Sales Executive, who he's sent in to help out
+	to help out
+		to give or provide what is necessary to accomplish a task or satisfy a need
+	send in
+		to cause to arrive or to be delivered to the recipient	
+	I'm off for cappuccino, every thing will be just fine
+	Has Rachel gone out?
+	She's a bit a man-eater
+	Noun. man-eater (plural man-eaters) An animal that has a reputation for eating humans, such as the tiger or shark
+	Well, not exactly	
+	I worked with her in my last project
+	she's always changing job
+	That's funny
+	useless
+	to threaten to sue company, after one of our .. fell off a shelf and broke his toe
+	better keep that under your hat	
+	Keep it secret
+	Oh right, I see
+	Well, now ...
+	I know
+	I'm not sure what to do
+	I'm going to have to speak with Paul about this
+	It's a good idea to refer up sometimes, ask the boss for advice
+	Say to him "I'm concerned that.."
+	I'm finding it very difficult to work with this person
+	But there are two people who are busy annoying each other
+	Right. I'll try
+	Paul, could I have a word please?
+	Of course, Anna.
+	Let's go in my office.
+	Now, how can I help?
+	Oh why's that?
+	I'm a bit concerned that she's made a mistake and it might affect our business.
+	Anything else?
+	Well, speaking personally, I don't think she's pulling her weight. 
+	to pull someone's weight = to do your fair share of work that a group of people is doing together
+	She doesn't seem to do any work and just keeps going out to buy cappuccinos.
+	I will look into this straight away and see if I can sort this out.
+	to sort something out = synonyms:	resolve, settle, solve, fix, work out, straighten out, deal with, put right, set right, rectify, 
+	So Anna has expressed her concerns to Paul, the boss
+	It's up to him to investigate.
+
+	
+	So Anna, how are you feeling today?
+		Frustrated. All that work I put in
+			Frustrated: làm thất vọng, làm vỡ mộng
+			put in: If you put in an amount of time or effort doing something, you spend that time or effort doing it. 
+	Tom, that's brilliant! Here, let me give you a big hug – you saved the day!
+	Funny that, my pens have gone missing too
+	I don't want to interfere but have you called that company in France to see how they are?
+		to interfere: gây trở ngại, quấy rầy
+	It's good customer service to call them and see how they are.
+	Tell you what. I'll go over there and you can call me and practise.
+	Rachel has messed things up again.
+	She's causing so much trouble.
+	She's got to go.
+
+	I’m not sure what he’s talking about but it sounds bad.
+		
+		I’ve been a loyal employee, I couldn’t face being unemployed.
+			loyal = trung thành, trung nghĩa, trung kiên
+		I’m not talking about redundancies yet.
+		
+		I think you’re gonna need some help with this, so I’m bringing in my best marketing executive, Rachel. 
+		What she doesn’t know about selling to Europe, you don’t wanna know.
+		She’ll be here in a few weeks’ time.
+		
+		She’ll want the best – the best tea, coffee, the best team.
+		I’ll expect improved results and profits
+		If not your necks will be on the line 
+			to put one's neck on the line = to put oneself at great risk
+			“Your necks will be on the line” – 
+			he means their jobs will be at risk if things don’t improve. 
+			It’s a worrying time for Tip Top Trading
+		We’d better get to work.
+		he’s all talk and no action.
+	
+	Smoking inside a public building is illegal – it’s against the law
+We take this very seriously. You had better step in to my office and we’ll talk about this.
+You need to give your reasons. Say, ‘I’m afraid it’s against company policy’. Go on you can do it.
+I'm going to send you a very strong text message
+Oh of course. Yeah, you deserve it.
+
+39)giving someone a verbal warning		
+	
+	That was unnecessary! But well done Anna for keeping cool and calm in a difficult situation. Let's hope Rachel has got the message. Here is a reminder of the phrases you could use when giving someone a verbal warning…
+		You've made some serious mistakes.
+		You need to consult me before you contact any of our clients.
+		These mistakes cannot happen again otherwise I will have to refer the matter to someone higher.
+		
+	New recruit Rachel has been making life difficult for Anna; she's been making some bad business decisions. Let's find out how Anna can save the day.
+
+	Right, we've definitely got to do something about Rachel… definitely… only, I'm a bit busy at the moment.
+
+	Oh and keep notes so you have a record of your conversation.
+	
+	Paul, she's already sent out the wrong order and now she's upset our new client. Plus, have you seen the way she dresses? I'm not happy and I think you've got to take some action.
+	
+	Anna, you're on fire! But stick to the facts, don't get personal about Rachel.
+	
+	Well I'm sure Mr Socrates would disagree with you. Look, if she is as bad as you say then I'll give you my permission to discipline her – give her a warning.
+	
+	Oh it's all very serious but I suppose I've got to do it.
+	
+	Can we talk please…now?
+	
+	Let's sit here
+	
+	Calm down. It's business, darling.
+	
+	Let's find out how Rachel is behaving.
+	
+	I need to see you in my office please Rachel, now…if you don't mind.
+	
+23)office policy
+	fire drill : an activity in which people practice leaving a place quickly so that they will know what to do if there is a fire
+	That was just a fire drill – a practice.
+	
+	If you see a fire, raise the alarm.
+	Walk calmly to your nearest fire exit.
+	Meet at the fire assembly point.
+	No smoking on company premises.
+		premises = a piece of land together with its buildings, esp considered as a place of business
+	Sorry to interrupt Paul… but the fire alarm's going off!
+	
+	Don't panic anyone. Everything will be OK
+	
+	in an emergency
+	
+	Just keep calm and say things like:
+	There's no need to panic.
+	Please leave the building and meet outside.
+	Use the stairs not the lift.
+	And when you're outside, you could say: Is anybody missing?
+	
+There are confidential documents in this office – non-staff are not allowed to see them
+
+
+----------------------------------------------------------------
+
+	============= LETTER =============
+	http://www.101businessletter.com/business-correspondence/request-for-a-catalogue.php
+
+	============= #POSITIVE =============
+
+	============= BODY =============
+
+	I assumed that other people, like me, were assuming country-western because we’re talking about Dallas and I want to get it out on the table so we can address some of the stereotypes and maybe blow some of them up
+	stereotypes 
+	Các định kiến
+
+	but it’s a great place to drop into
+
+	Take a date
+
+	Excellent. Where we going to go next?
+
+	follow the yellow brick road
+	the Yellow Brick Road. BrE. a course of action that a person takes believing that it will lead to good things. It comes from the Yellow Brick Road in The Wizard of Oz which Dorothy and her friends follow to the Emerald City.
+
+	Great, that sounds like a good idea
+
+	my life is in the hands of someone
+
+	to crack the top 100: lot vao top 100
+
+	that makes HN just about the coolest person ever.
+
+	that car talks for “oh yeah”
+
+	we are going through together: chung ta cung vuot qua
+
+	When I found out we are going to work together again. All I could say was “Yeeha”
+
+	we are bonding
+
+	resilience /ri’ziliəns/ : khả năng phục hồi nhanh sức mạnh
+
+	determination /di,tə:mi’neiʃn/: tính quả quyết
+
+	just relax and enjoy the ride: thuong thuc chuyen di
+
+	getting it out: khoi benh roi
+
+	that’s a load off: nhe. ca? nguoi
+
+	enjoy your stay: noi o
+
+	Get up, get loud laʊd: nhay len, la het len
+
+	Pump up the party: khuay dong
+
+	Relax rɪˈlæks you guys
+
+	look at it as an adventure
+
+	the whole point of this trip is to have little father-son bonding time: gang bo
+
+	walking in the halls with blue eyes, all perky: thich thu, ngao man
+
+	just resting the cramp: nghi ngoi
+
+	run away
+
+	To hang out (verb) – We must hang out sometime – It means that they are free and not doing anything special.
+
+	Work it Srah: co len
+
+	work it out: nhay
+
+	pop it: nhay len
+
+	feel better, get well
+
+	this is much better
+
+	pick up chicks: tan gai
+
+	Good point
+
+	I can finally breath: cuoi cung toi cung co the tho
+
+	that’s obvious
+
+	New to me!
+
+	Good story, I can’t wait until I can legally drink
+
+	I don’t think that is true.
+
+	Everything was awesome.
+
+	Jesus that was amazing
+
+	Well that was amazing.
+
+	My god, my body is ready !!!!
+
+	Oh dear…What have you done
+
+	I have to take a walk after reading this to calm down. Not kidding.
+
+	Awe, congrats!
+
+	Awesome – I don’t get how to do this, but this guy has talent:
+
+	I felt the awakening!
+
+	I can’t wait to see this clown in office. America, make me proud once again.
+
+	If I ever get married, my first choice for honeymoon would be Korea. Provided I could find a Korean girl willing marry a Korean guy
+
+	I have not seen this video before . nice .
+
+	would read again
+
+	Good, you can save me the trouble.
+
+	Pretty cool.
+
+	Woot! Can’t wait. : Woot là một từ tiếng lóng. Nó có nghĩa là một biểu hiện của niềm vui và hạnh phúc
+
+	Trailer looks alright
+
+	I liked it. Way to early to tell where it’s going but I loved the way it started.
+
+	I haven’t had this much fun since long time
+
+	To have a blast – It was awesome. Everyone had a blast “something is great or you had an amazing and fun time”
+
+	David Fincher would be an obvious choice.
+
+	I’m enjoying it so far.
+
+	I’ve probably seen Vince Vaughn in a dramatic role before
+
+	Good to see Microsoft expanding into other areas.
+
+	Really curious to see how the Surface Book performs!
+
+	I think you may be right
+
+	hahaha this cracked me up : lam ai cuoi
+
+	shades: cho co bong ram
+
+	It’s cheer me up: lam toi vui
+
+	I totally, really,
+
+	Perfect, exactly, not happy, confused
+
+	this is so sweet
+
+	nature’s bounty is abundant: thien nhien luo^n ha\o pho/ng
+
+	I likey: toi rat thich
+
+	absolutely: hoan toan nhu vay
+
+	to smell up this place: lam toa huong khu nay
+
+	I’ve never smelt anything like this
+
+	It’s light , it’s subtle: mui thom phang phat
+
+	This is your moment: day la khoang khac toa sang cua ban
+
+	My time is now
+
+	My gorgeous little star
+
+	That’s fantastic: that khong tuong – extraordinarily good; used especially as intensifiers
+
+	precious dress
+
+	it’s catchy: hap dan qua
+
+	you look gorgeous: long lay
+
+	well, on the bright side
+
+	look on the bright side: nhin vao mat tich cuc
+
+	he seem like a sweet boy
+
+	I get into character: toi nho tung chu
+
+	Bold choice: lua chon tao baothat is all the reward I need: phan thuong cho toi
+
+	I’ never missed that shows
+
+	I can’t believe how cool he is
+
+	Save all that wonderful charm for the checkout [ˈtʃɛkˌaʊt] lady at the market
+
+	By the way, love the top
+
+	It’s awful!”
+
+	To be in – It’s the in thing now!” – it means to be in fashion or trending at the moment
+
+	innocent girl: ngay tho
+
+	Smell is incredible, wonderful: that tuyet
+
+	It’s punny: ngon
+
+	We have a nice talk
+
+	awesome
+
+	you rock
+
+	i’m so proud of you
+
+	There is no stopping you there
+
+	Impressive
+
+	Great to see you again
+
+	You’re one of us now
+
+	we stay united: doan ket
+
+	She’s a friend of mine
+
+	why aren’t you still performing?
+
+	he never stop giving: ko ngung cong hien
+
+	He’s cool off
+
+	Thank for being so thoughtful: cam on da chu dao
+
+	I’m going to be close to famous person
+
+	how dead this place is without you
+
+	Treat me
+
+	You complete me: hoan thien toi
+
+	It made sense: no hop ly
+
+	My buddy
+
+	I bet she is a nice kid
+
+	This is above and beyond: Có nghĩa là (cái gì đó/điều gì đó) đi hơn yêu cầu hoặc cần thiết phải làm
+
+	My pleasure: ko co chi, viec toi ma
+
+	Thank for the thought
+
+	If you need me, I’m in the lamp: than den
+
+	i’ve got a very special job for you
+
+	I’m about to make you proud
+
+	what else do you need us to do
+
+	right off the bat: ngay lap tuc
+
+	Whatever you say
+
+	I think we’ll all do
+
+	keep up the good work
+
+	keep up the great work
+
+	go ahead, start running
+
+	Don’t be silly, you deserve everything you’re gonna get: ban xung dang voi nhung gi ban da lam
+
+	you feel the same way
+
+	We have so much in common
+
+	Which is why i might look familiar
+
+	That’s just it: Dung roi . Yes, it is a kind of set expression, similar to “That’s it!”, but with “just” inserted to enhance the sense of “exactly (that)” or “precisely (that)”.
+
+	Me too
+
+	Everything worked out: on thoa
+
+	no one should pass up
+
+	hasta la vista: see you again . The term “Hasta la vista” is a Spanish farewell that can be literally translated as “Until the (next) sighting” and means “See you later” and “Goodbye”
+
+	Well, hasta la pasta: ‘until we meet’
+
+	good day sir: good bye
+
+	I’ll make you a deal
+
+	I have a compromise: toi co mot thoa hiep
+
+	you’ve got a deal: dong y
+
+	I gonna win the bet: toi se
+
+	Come on in: moi vao
+
+	oh man you love me
+
+	I got nerve: toi can dam
+
+	you are dating Ashley: dang hen ho
+
+	you date
+
+	you got me flowers
+
+	you betcha: yes, you can bet on it
+
+	Teenager 1: Dude, are you alright?
+
+	Teenager 2: You Betcha
+
+	excuse me, coming through: cho qua nao
+
+	good enough for
+
+	runt – nguoi coi coc
+
+	i may be slow but i’m ahead of you
+
+	You wash my back; I’ll wash yours – neu ban giup toi, toi se giup ban
+
+	""Um, the sky?” Your friend was asking you how you were, but how were you supposed to know?
+
+	“It was awesome! I loved it!” (They thought it was a great movie).
+
+	you might as well be – We might as well watch it’’, có nghĩa là ’’ Tại sao không xem phim đó nhỉ?
+
+	as well cũng, cũng được, không hề gì
+
+	I framed the cover
+
+	Big whoop
+
+	crushing : phai long ai
+
+	you’re so crushing on Michael right now!”
+
+	To be ripped -
+
+	If a person is ripped (usually men/guys, but not always) means they have great muscles and bodies
+
+	“Dude, you’re so ripped! What’s your secret?”-
+
+	your point?
+
+	Cushy (adj.): Comfortably easy. ex: “A cushy job.”
+
+	Yuppie (n.): Abbreviated for of “young urban professional”; said of young, very career-oriented, financially successful people.
+
+	ballroom dancing – nhay co dien
+
+	chicks dig it: con gai thich the
+
+	humdinger [’hʌmdɪŋə®]
+
+	someone of remarkable excellence
+
+	he tries to soften it up with a song
+
+	xoa diu
+
+	which would be an improvement over this paint job
+
+	creepy
+
+	/’kri:pi/ tính từ
+
+	rùng mình, sởn gáy,
+
+	that was a creepy good
+
+	I’m screaming inside
+
+	You’re also raising your voices for causes that you care about, like saving the old trees of Hanoi
+
+	In another time, the profession of these shared ideals and our common story of throwing off colonialism might have brought us closer together sooner. But instead, Cold War rivalries and fears of communism pulled us into conflict
+	to throw off : to free oneself of; discard
+
+	More recently, over the past two decades, Vietnam has achieved enormous progress, and today the world can see the strides that you have made
+	stride: bước dài
+
+	new shopping malls and urban centers
+
+	And we owe them a debt of gratitude
+
+	gratitude /’grætitju:d/ danh từ / lòng biết ơn, sự nhớ ơn
+
+	You can see it in the skyscrapers shooting above the horizon and the shops that are springing up at every corner
+
+	skyscrapers: nha choc troi
+
+	like the three that we’re about to meet — who are eager to strike out on their own, start something new, and shape their own destinies. They want to contribute to their communities and help people live better lives.
+	to shape: định đường, định hướng
+	to shape their own destinies: làm chủ vận mệnh mình
+	strike out on your own : to start doing something new or different, especially in order to become more independent
+	strike out on your own: O’Connor quit his job and decided to strike out on his own.
+	destiny /’destini/ vận số, vận mệnh, số phận
+
+	But it’s also about creating good jobs, and developing new products, and devising ways to serve others
+	to devise: nghĩ ra, đặt (kế hoạch), sáng chế, phát minh
+
+	make a great product or deliver a great service
+
+	And we’re seeing major acquisitions
+	acquisition /,ækwi’ziʃn/ sự đạt được
+
+	Hopefully it also encourages other Vietnamese entrepreneurs to chase that new great idea and start that new company, which will continue to fuel an ever-expanding Vietnam economy.
+
+	we’ll help empower the next generation of women business owners
+
+	it will accelerate economic reforms here in Vietnam, boost your economic competitiveness
+	accelerate : thúc mau
+	boost : nâng lên
+
+	and it will improve business conditions so that entrepreneurs like you can thrive
+	to thrive / thịnh vượng
+
+	So I’m looking forward to hearing from these outstanding young leaders
+
+	to continue to nurture the startups that they’re involved with
+	to nurture / nuôi nấng
+
+	So please give them a big round of applause, and we’ll start our conversation
+
+	But as we often do, we regularly remind Turkish authorities to ensure that their actions uphold the universal, democratic values that are enshrined in Turkey’s constitution
+
+	to uphold : nâng lên; ngước (mắt…) lên; giưng cao
+
+	universal : thuộc vũ trụ, thuộc thế giới, thuộc vạn vật
+
+	to enshrine/ɪnˈʃraɪn/: cất giữ to officially record something such as an idea or principle in a document so that it cannot be ignored
+
+	But the democratic institutions in Brazil are sturdy and should be up to the test of weathering this difficult political situation
+
+	sturdy /’stə:di/ khoẻ mạnh, cứng cáp, cường tráng
+
+	Judge Garland has been widely viewed as a meticulous and cautious jurist, writing with his precision and an eye toward ensuring that the Court does not overreach in any particular case.
+
+	overreach /,ouvə’ri:tʃ/ vượt qua, vượt tới trước;; với quá xa, với quá cao
+
+	jurist /’dʤuərist/ nhà luật học, luật gia
+
+	cautious /’kɔ:ʃəs/ thận trọng, cẩn thận
+
+	meticulous /mi’tikjuləs/ tỉ mỉ, quá kỹ càng
+
+	But we’re seeing these kinds of infrastructure problems spring up in communities all across the country. And it doesn’t distinguish by race or by region. Everybody needs roads. Everybody needs airports.
+
+	infrastructure /’infrə,strʌktʃə/ cơ sở hạ tầng
+	distinguish /dɪˈstɪŋɡwɪʃ/ phân biệt
+
+	spring up
+	to appear or to be produced suddenly and quickly
+	mọc lên; xuất hiện
+
+	race: chung toc
+
+	as/so long as: tru khi
+
+	used before saying the conditions that will make something else happen or be true
+
+	My parents don’t care what job I get, as long as I’m happy.
+
+	I think we run on what we’re for, not just on what we’re against
+
+	And although it has been difficult to get through Republican Congresses to get those things done, the truth is, is that they continue to be prescriptions that would really help people
+	get through something:
+
+	finish a task completely
+
+	to manage to deal with a difficult situation or to stay alive until it is over
+
+	ex: The refugees will need help to get through the winter.
+
+	To level : làm cho bằng nhau, làm cho bình đẳng
+
+	To create new jobs, they should invest in our infrastructure — our roads, our bridges, our schools, our water mains.
+
+	To reward some of the hardest-working people in America, Congress should raise the minimum wage
+
+	Seven years later, in April 2016, our economy added 160,000 new jobs. That makes April the 74th consecutive month of private sector job growth in America
+
+	consecutive /kənˈsekjətɪv/ liên tục, liên tiếp, tiếp liền nhau
+
+	sector: khu vực
+
+	Over that record streak of job growth, our businesses have created 14.6 million new jobs in all
+
+	streak /strik/ đường sọc / a line or long mark on something that is a different color than the color surrounding it
+
+	And if the Republican Congress joined us to take some steps that are pretty common-sense, then we could put some additional wind at the backs of working Americans.
+
+	But I also know that Cuba will always stand out because of the talent, hard work, and pride of the Cuban people. That’s your strength.
+
+	to stand out: nổi bật lên / to be much more impressive or important than other people or things
+
+	For all of our differences, the Cuban and American people share common values in their own lives. A sense of patriotism and a sense of pride — a lot of pride. A profound love of family.
+
+	A passion for our children, a commitment to their education. And that’s why I believe our grandchildren will look back on this period of isolation as an aberration, as just one chapter in a longer story of family and of friendship
+
+	patriotism: /ˈpætriəˌtɪz(ə)m/ strong feelings of love, respect, and duty towards your country
+
+	profound: sâu, thăm thẳm
+
+	passion(n)
+
+	passionate: sôi nổi, say sưa, say đắm, nồng nàn, nồng nhiệt, thiết tha
+
+	aberration /ˌæbəˈreɪʃ(ə)n/ sự lầm lạc; phút lầm lạc
+
+	the United States is founded upon the rights of the individual
+
+	A policy of isolation designed for the Cold War made little sense in the 21st century
+
+	we should not fear change, we should embrace it
+
+	to embrace /ɪmˈbreɪs/ to put your arms around someone in order to show love or friendship
+
+	And these changes have been welcomed, even though there are still opponents to these policies
+
+	And today, I want to share with you my vision of what our future can be. I want the Cuban people — especially the young people — 
+	to understand why I believe that you should look to the future with hope; not the false promise /ˈprɒmɪs/which insists that things are better than they really are, 
+	or the blind optimism that says all your problems can go away tomorrow
+
+	insist: nhấn mạnh , khăng khăng
+
+	optimism: a tendency to be hopeful and to expect that good things will probably happen
+
+	In a global economy, powered by ideas and information, a country’s greatest asset is its people
+
+	can “innovate and adapt without losing our identity…our secret is in not copying or imitating but simply being ourselves.”
+
+	identity: cá tính
+
+	imitating /ˈɪmɪteɪt/: bắt chước
+
+	It’s time to lift the embargo
+
+	lift: nhấc lên
+
+	embargo/ɪmˈbɑː®ɡəʊ/ government order preventing trade with another country
+
+	It’s up to you. And I can tell you as a friend that sustainable prosperity in the 21st century depends upon education, health care, and environmental protection
+
+	prosperity/prɒˈsperəti/ sự thịnh vượng / the situation of being successful and having a lot of money
+
+	sustainable /səˈsteɪnəb(ə)l/ kha nang duy trì liên tục / capable of continuing for a long time at the same level
+
+	If you can’t access information online, if you cannot be exposed to different points of view, you will not reach your full potential
+
+	expose /ɪkˈspəʊz/ bộc lộ / to allow something that is usually covered or hidden to be seen
+
+	I belive in maintaining for individuals the right to pursue their dreams
+	pursue /pə’sju:/ theo đuổi
+
+	But I also believe that government has the capacity, the federal government has the capacity to help open up opportunity and create ladders of opportunity and to create frameworks where the American people can succeed.
+
+	ladder : a piece of equipment for reaching high places that consists of two long pieces of wood or metal joined by smaller pieces called
+
+	Let’s grade them. I propose we grade our schools so parents know which schools are succeeding and failing, so they can take their child to a — to a school that he’s being more successful.
+
+	I’ve been there. Massachusetts schools are ranked number one in the nation
+
+	And that meant I figured out from day one I had to get along and I had to work across the aisle to get anything done
+
+	I will take ideas from anybody, that’s how we’re going to wind down the war in Afghanistan
+
+	wind down: to draw gradually toward an end
+
+	that’s how: do la cach ma
+
+	being able to describe exactly what it is that you intend to do, not just saying, “I’ll sit down,” but you have to have a plan.
+
+	they fought back against us reining in the excesses of Wall Street
+
+	reining: gò cương
+
+	excesses: /ɪkˈses/ sự vượt quá giới hạn
+
+	You know, four years ago, we were going through a major crisis. And yet my faith and confidence in the American future is undiminished. And the reason is because of its people,
+
+	faith: sự tin cậy
+
+	undiminished: không giảm, không bớt
+
+	a company in Minnesota who was willing to give up salaries and perks for their executives to make sure that they didn’t lay off workers during a recession
+
+	executives: nguoi dieu hanh
+
+	lay off workers: duoi viec
+
+	The auto workers that you meet in Toledo or Detroit take such pride in building the best cars in the world, not just because of a paycheck, but because it gives them that sense of pride, that they’re helping to build America
+
+	And so the question now is how do we build on those strengths. And everything that I’ve tried to do, and everything that I’m now proposing for the next four years in terms of improving our education system or developing American energy
+
+	All those things are designed to make sure that the American people, their genius, their grit, their determination, is — is channeled and — and they have an opportunity to succeed. And everybody’s getting a fair shot. And everybody’s getting a fair share
+
+	But they lead in very different directions
+
+	you’ll continue to see a middle-class squeeze with incomes going down and prices going up
+
+	squeeze/skwiz/: to press something firmly, especially with your hands: sự ép
+
+	I’ll get incomes up again
+
+	roll out meaning, definition, what is roll out: to make a new product, service, or system available for the first time
+
+	Muhammad Ali, once paid tribute to a Cuban that he could never fight — saying that he would only be able to reach a draw with the great Cuban, Teofilo Stevenson
+	to reach a draw: co gang hoa
+
+	Over the years, our cultures have blended together. Dr. Carlos Finlay’s work in Cuba paved the way for generations of doctors, including Walter Reed, who drew on Dr. Finlay’s work to help combat Yellow Fever
+
+	to blend together: pha tron
+
+	pave: lát (đường, sàn…)
+
+	to pave the way for: to create a situation that makes it possible or easier for something to happen
+
+	generation /,dʤenə’reiʃn/ thế hệ, đời
+
+	Ernest Hemingway made a home in Cuba, and found inspiration /ˌɪnspɪˈreɪʃ(ə)n/ in the waters of these shores.
+
+	I’m sure President Castro would say the same thing — I know, because I’ve heard him address those differences at length
+
+	I have come here to bury the last remnant of the Cold War in the Americas. I have come here to extend the hand of friendship to the Cuban people
+
+	remnant /’remnənt/: tàn dư
+
+	We stand in solidarity with them in condemning these outrageous attacks against innocent people
+
+	solidarity: sự đoàn kết
+
+	condemn /kən’dem/: kết án, kết tội
+
+	to stand in : to do the job that another person was going to do or usually does
+
+	outrageous /aut’reidʤəs/: táo bạo, vô nhân đạo
+
+	I’m glad you raised that
+
+	with an emphasis throught out
+
+	[tu dau den cuoi]
+
+	on differences, specific and choices.
+
+	to have two minutes closing statement:
+
+	2 phut de ket thuc
+
+	There will be six roughly [phong chung] 15 minutes segments [d-oa.n] with 2 minutes answers[doi dap]
+
+	Analysing..and keeping are only a few of the ways I gather…
+
+	Through knowledge of investment I monitor sthg that impacts a…
+
+	As a…I know the boudaries of and can be trusted to keep
+
+	The alternative to that..is , possibly at a less than desirable price
+
+	I have enclosed the ….
+
+	Please find enclosed the ….
+
+	Enclosed is a copy of the receipt for the expenses I incurred to correct your mistake
+
+	to incur: chịu, gánh, mắc, bị
+
+	Would you mind checking to be sure that…
+
+	I’d be happy to … and see exactly where that email travelled. That’ll help your IT team figure out where it’s going
+
+	I am also happy to inform you that
+
+	I can be reached during regular business hours in the following ways
+
+	regular /’rəgjulə/ : đều đều, không thay đổi; thường lệ
+
+	If approved at our end, the order will be placed in 2 weeks.
+
+	I will talk with J and S about these options and get their suggestion
+
+	I created..the team can use it as a …and whatever else the team wants to share.
+
+	I will check with my team.
+
+	What can we do to fulfill J’s request of having the testing completed ideally today?
+
+	Based on ..’s input, about FS being reviewed by user
+
+	If I’m not mistaken
+
+	…-You are now assigned for
+
+	I have a comment below in green
+
+	Some points you may already be aware
+
+	This is very cool. Thank you for finding this.
+
+	It seems the information is not available
+
+	However, from your words, it seems you need us to…
+
+	You have been identified as acceptable to serve as …for a…
+
+	As we discussed
+
+	Everything has finally come together, and we’re ready to…
+
+	In light of this matter, I am intending to follow up if you would like to see a demonstration of our product
+
+	I do think “in light of” still carries a sense of “the light of knowledge being shed,” which accounts for the frequency of phrases like “in light of this new information …” and “in light of recent events …”
+
+	I have already heard about you and I am very exicted to meet you and discuss to you about your venture
+
+	It is by her request that I am introducing her
+
+	They are known to us to have exceptional[khac thuong] technical skill
+
+	We have eaten in your restaurant several times in the past but this is the first time we have received such bad treatment.
+
+	I am not asking for a refund but I would like you to improve the quality of your ….
+
+	But you have not mentioned the type of chairs you want. As you are well aware that we have three types : CHR 100, CHR 200, and CHR 300
+
+	Therefore, we are sometimes in short supply.
+
+	Since you are our old and trusted customer, we are filling your order on priority.
+
+	Kindly send immediately the details of the type of chairs you want to be sent.
+
+	You may indicate your requirement on the margin or bottom of this bottom of this letter and mail it back to us by return of post sot that we may despatch your consignment at the earliest.
+
+	We are pleased to let you know that recently we have introduced a very attractive multi-purpose plastic table TBL-A1. It costs USD390,
+
+	not in stock
+
+	in short supply
+
+	We also agree to your trade discount of 25%, but we want that
+
+	For us the time factor and delivery schedule is of utmost importance and so we insist on the specified time schedule and reserve the right to refuse to take delivery of the consignment in case of its reaching us late
+
+	We shall send it day after tomorrow
+
+	In beauty and elegance it is the last word.
+
+	elegance /’eligəns/ tính thanh lịch, tính tao nhã
+
+	And the answer is yes, but it’s going to take a different part, not the one..
+
+	My plan has five basic parts. One, …
+
+	I want to underline that -
+
+	pledge
+
+	loi cam ket
+
+	Rommney’s pledge of not reducing
+
+	Based on this information, the tax account for..has been locked
+
+	Begining with the date of this letter you understand that you have entered into a six month…
+
+	In short, It is clear to me that
+
+	went through the worst
+
+	four years ago, we went through the worst…
+
+	go through: đi qua, xong; thành công
+
+	perspective
+
+	he has a perspective [viễn cảnh] that if…
+
+	I’ve got a different view
+
+	to boot thêm vào đó, nữa
+
+	to create a whole lot of millionaires to boot
+
+	to talk spcecially
+
+	let me talk spcecially what we need to do
+
+	to clear up
+
+	I’d like to clear up the record and go through it piece by piece
+
+	keep tuition low for your people
+
+	So, all of this is possible.
+
+	by doing that, we can
+
+	I’m appreciated the chance to be with the president
+
+	to be going to be up to
+
+	Ai đó có khả năng làm việc công việc gì hoặc đối mặt với thử thách nào đó.
+
+	Now, it ultimately[chu yeu la] is going to be up to the voters
+
+	under Gove Ram’s definition
+
+	they can create their own pathway [đường nhỏ] to…
+
+	This is obviously a very tender topic: nha.y ca?m
+
+	burden:ganh nang
+
+	to reduce the burden being paid by: giam ganh nang
+
+	to be burdened
+
+	The’d be burdened with tax: thue chồng chất
+
+	to get the job done
+
+	That doesn’t get the job done: ko hoan thanh tr nhiem nghe nghiep	
+	As a matter of fact, : that vay
+
+	And a reality is it’s…: va thuc te la
+
+	Let me make one more point
+
+	attitude:
+
+	thái độ, quan điểm
+
+	My attitude is
+
+	to go down the path:
+
+	quyet dinh lam dieu gi do dac biet
+
+	I want to go down the path of growth that puts American to work with more money comming in
+
+	in order to get it:
+
+	de lam dc dieu do
+
+	more money comming in:
+
+	tien vao tui
+
+	right off the bat:
+
+	immediately from the beginning
+
+	right away: without delay
+
+	right away , make a change
+
+	to be a recipe for: [directions for making something] phương pháp
+
+	I think math , common sense and our history shows us that’s not a recipe for growth
+
+	That’s not a recipe to growth: ko phai la mot phuong phap de phat trien
+	to keep referring to [quy vào]
+
+	you keep referring to
+
+	fiercely: in a physically fierce manner
+
+	dữ dội, mãnh liệt
+
+	she was fiercely independent
+
+	to work in her way up: to make progress in a process or structure / work hard to get the goal
+
+	guarantee
+
+	a written assurance that some product or service will be provided or will meet certain specifications
+
+	(pháp lý) sự bảo đảm, sự cam đoan; sự bảo lãnh
+
+	there was a basic guarantee, a floor under which she could not go
+
+	And that’s the perspective I bring when	I think about whats called entitlements
+
+	As I indicated before, when we’ve talking about..,
+
+	magnitude [’mægnɪtuːd /-tjuːd]
+
+	tầm lớn, độ lớn, lượng
+
+	and the magnitude of the tax cuts you are talking about would end up resulting in….but more importanly, would not help us growth
+
+	would end up resulting in
+
+	but more importanly:
+
+	nhung quan trong hon nua la
+
+	how do we strengthen the system over the long term
+
+	to bring down the cost
+
+	if we can deal with
+
+	neu chung ta co the giai quyet
+
+	no longer
+
+	not now as formerly
+
+	by no longer overpaying insurance companies
+
+	overpay /’ouvə’pei/: trả quá nhiều, trả thù lao quá cao (ai, việc gì)
+
+	to lower
+
+	to lower prescription drug costs
+
+	prescription /pris’kripʃn/
+
+	(y học) sự cho đơn; đơn thuốc
+
+	to make a dent in sthg
+
+	to make a depression in sthg
+
+	giảm
+
+	make a significant dent in providing them the kind of
+
+	preventive (adj)
+
+	(y học) phòng bệnh
+
+	the kind of preventive care
+
+	to occur
+
+	xảy đên
+
+	what changes are going to be occuring.
+
+	to get + ppp = action performed by you or someone
+
+	this work will get done by late today
+
+	to get paid:
+
+	phai tra chi tra
+
+	to reduce the rates you get paid across the board
+
+	my own view
+
+	I know my own view is
+
+	under that scenario
+
+	We also have 50 percent of the doctors who say they won’t take … under that scenario
+
+	Now, you point out, …
+
+	Let me just point out,
+
+	But the idea…, in my opinion, a mistake.
+
+	And with regards to young people coming along
+
+	be (or come) along : arrive , come into being or existence
+
+	for people comming along that are young
+
+	I want to make sure ….(noun)	are there for you without any question.
+
+	First of all, I think
+
+	And the essence of the plan is…
+
+	essence (n): bản chất, thực chất
+
+	I don’t, let me explain why
+
+	For you, You may want to listen because this will affect you
+
+	Now, in fairness, what Gover has now said is he’ll…
+
+	alongside /ə’lɔɳ’said/
+
+	song song với, cùng
+
+	alongside it
+
+	precisely /pri’saisli/
+
+	(phó từ) đúng, chính xác
+
+	precisely at the time when….
+
+	in need of
+
+	they are most in need of decent helth care
+
+	decent/’di:snt/
+
+	tử tế, tốt
+
+	to roll it back
+
+	reduce / decrease
+
+	to be fond of: ưa, mến, thích
+
+	and I have become fond of…
+
+	substantially
+
+	về thực chất, về căn bản
+
+	that’s why they were supportive of the approach that we took
+
+	I think this is a great example
+
+	stamp:
+
+	đóng dấu lên
+
+	that’s were stamping as A-1 as great investments when they weren’t
+
+	make money hand over fist
+
+	kiem tien nhanh, loi nhanh
+
+	close money hand over fist
+
+	lo rat nhanh
+
+	toughest
+
+	tough/tʌf/: tính từ: cứng rắn, cứng cỏi,
+
+	We stepped in and had the toughest reforms on the Wall Street
+
+	reform: sua doi
+
+	Except they didn’t ever go on to define what a qualified mortgage
+
+	mortgage: /ˈmɔː®ɡɪdʒ/: a legal agreement in which you borrow money from a bank in order to buy a house. You pay back your mortgage by making monthly payments
+
+	sự thế chấp
+
+	reluctant /rɪˈlʌktənt/ not willing to do something
+
+	tính từ:	miễn cưỡng, bất đắc dĩ
+
+	banks are reluctant to make loans
+
+	I can’t afford insurance for my self or my son
+
+	to run for office
+
+	to stand as a candidate for an office
+
+	when the president ran for office , he said that
+
+	Expensive things hurt families
+
+	to put in place
+
+	to take care about positioning and fix it / return to its proper location
+
+	it’s putting in place an unselected board that’s going to tell people
+
+	Mr President, the argument against repeal
+
+	bankrupt
+
+	tính từ: vỡ nợ, phá sản
+
+	consequence
+
+	(n) hậu quả, kết quả
+
+	And so as a consequence, they’re paying their premiums
+
+	As a matter of fact
+
+	alongside
+
+	sát cạnh, kế bên
+
+	we did work on this alongside working on jobs
+
+	take over
+
+	(n)su quan ly, sự tiếp quản
+
+	it doesn’t mean a goverment take over. You keep yourself
+
+	to take over
+
+	quan ly
+
+	to jerk someone around
+
+	to treat badly especially by being underhanded or inconsistent
+
+	But it does say insurance companies can’t jerk you around
+
+	arbitrary
+
+	tính từ: được tuỳ ý quyết định
+
+	they can’t impose arbitrary life time limits
+
+	to impose
+
+	bắt chịu
+
+	you’ll get lower if you are out there trying to get insurance on the individual market
+
+	No, I think I had five seconds before you interrupted me
+
+	Your five seconds went away along time ago
+
+	Mr Gov, tell the president directly why you think what he just said is wrong about “Care”
+
+	entitlement : right granted by law or contract (especially a right to benefits)
+
+	quyền, sự được phép làm
+
+	welfare: phuc loi
+
+	corporate welfare
+
+	frankly: thẳng thắn, trung thực
+
+	medicaid [’medɪkeɪd]: health care for the needy; a federally and state-funded program
+
+	autism
+
+	autistic [ɔː’tɪstɪk] kids
+
+	housing nhà ở (nói chung) has began to rise
+
+	gasoline /’gæsəli:n/
+
+	by the way
+
+	used to introduce a new subject to be considered or to give further information
+
+	[nhân tiện, nhân thể, nhân đây]
+
+	anyway: dù sao chăng nữa
+
+	The other thing,
+
+	president debate: cuoc tranh luan
+
+	to rub your hand: xoa tay ban
+
+	to grab my arm: cho^.p tay toi
+
+	to be out of
+
+	I’ve been out of work: ra khoi noi lam viec
+
+	to keep baby in her arm
+
+	Trickle down:
+
+	chảy xuống: Lý thuyết cho rằng có thể đạt được phát triển kinh tế tốt nhất bằng cách cứ để cho các đơn vị kinh doanh phát triển bởi vì sự phát đạt của họ cuối cùng cũng chảy xuống người có lợi tức trung bình và thấp, những người này rất có lợi vì sẽ làm tăng hoạt động kinh tế. Các nhà kinh tế phản đối lý thuyết này nói rằng nó sẽ làm cho sự phát triển kéo dài hơn là nếu nhà nước trực tiếp cấp phúc lợi cho thành phần lợi tức trung bình và thấp.
+
+	coal: than da/
+
+	middle income Americans: nguoi dan co thu nhap trung binh
+
+	upper income individuals
+
+	the folks at the top: nhung nguoi
+
+	deduction: sự khấu đi, sự trừ đi – a reduction in the gross amount on which a tax is calculated
+
+	exemption: sự miễn (thuế…)
+
+	moral: dao duc
+
+	to push through
+
+	to work through: to deal with something such as a problem or a strong feeling by thinking and talking about it
+
+	to compel to accept
+
+	Thúc đẩy, thúc giục (làm gì)
+
+	what you did, was to push through a plan without a vote
+
+	Anyway = Anyhow: dù sao, dù thế nào đi nữa, ít nhấT
+
+	Any way: thường dùng trong cụm từ ‘in any way’, có nghĩa là hàm ý bằng bất cứ phương cách
+
+	We should help her in any way.
+
+	to engage
+
+	cam kết
+
+	to attract and keep someone’s interest or attention
+
+	to start to employ someone or use their services
+
+	if a part of a machine engages, or if you engage it, it fits into another part so that they work together
+
+	to start to fight with an enemy in battle
+
+	the key task we have in helth care is to get the costs down so it’s more affordable for families.
+
+	you example of Clinic
+
+	I was astonished/əˈstɒnɪʃt/:
+
+	[very surprised about something that you did not expect] lấy làm ngạc nhiên về…
+
+	I was astonished at the creativity /ˌkriːeɪˈtɪvəti/ and innovation that exits in American people
+
+	incentive/ɪnˈsentɪv/
+
+	[something that makes you want to do something or to work harder, because you know that you will benefit by doing this]sự khuyến khích, sự khích lệ; sự thúc đẩy
+
+	he doesn’t know the details
+
+	And at some ponts, I think the American people have to ask themselves, is the reason that Govr is keeping all these plan to replace secret because they’re too good?
+
+	if we got problems, we got to make choices. And the choices we’ve made have been ones that ultimately are benefiting middle-class all families
+
+	I have to respond to that
+
+	to lay out
+
+	bố trí, sắp đặt
+
+	when RR ran for office, he laid out the principles that he was going to foster
+
+	to foster
+
+	nuôi dưỡng, nuôi nấng
+
+	There are alternatives to accomplish the objective. I have, which is bring down rates
+
+	We want to give these gateways of opportunity for all Americans
+
+	better off
+
+	adj. in a more fortunate or prosperous condition
+
+	All Americans are getting opportunity we’re all going to be better off
+
+	to apply those same principles, it come to education
+
+	to make sure we maintain our technical lead and our people are skilled and able to succeed
+
+	hard-pressed
+
+	tính từ: bận rộn, lu bu
+
+	And hard-pressed state right now can’t all do that
+
+	to endow
+
+	give qualities or abilities to
+
+	to pursue /pə’sju:/
+
+	theo, đuổi theo
+
+	============= HEAD =============
+
+	Havana is only 90 miles from Florida, but to get here we had to travel a great distance — over barriers of history and ideology; barriers of pain and separation
+
+	ideology: tư tưởng, hệ tư tưởng
+
+	I want to thank you for the kindness that you’ve shown to me and Michelle, Malia, Sasha, my mother-in-law, Marian.
+
+	thank you so much for the warm welcome that I have received, that my family have received, and that our delegation has received. It is an extraordinary honor to be here today
+
+	delegation phái đoàn, đoàn đại biểu
+
+	On Jan 01 1996 I …Upon my return, I learned you had cut the wrong
+
+	Are you planning to…? If so, you will…
+
+	Please can you provide the following information on your products?
+
+	I’m so sorry for the …troubles!
+
+	On behalf of the entire SS staff. I’d like to take this opportunity to welcome you as a new customer.
+
+	On receipt of the your letter/quotation: khi nhan duoc thu ong
+
+	I’m writing to you to present our project of HA
+
+	I’m writting to express my sincere interest in the available…position
+
+	I’m writing to response to your ad…
+
+	I just spoke with SA at the … Hes fascinated by our project
+
+	Monday I join what I have seen is a phenomenal team with outstanding leadership Chain. My hope is to continue the team’s success and guide the team in to next journey.
+
+	In talking with … following yesterday’s meeting, the…Meaning, it is not allowed … and therefore corrupt data.
+
+	Good morning Team -
+
+	Hello ..,
+
+	Going forward, please have the team address the daily status to me
+
+	Thank you ..,
+
+	I am aware team uses this daily report
+
+	right off the bat
+
+	(từ Mỹ,nghĩa Mỹ) ngay lập tức, không chậm trễ
+
+	Right off the bat, the impression
+
+	Is there an impediment for you, due to …not being finished?
+
+	I trust your direction
+
+	Dear,
+
+	I am a regular reader of your blog.
+
+	Glad to receive your email
+
+	Please take notes
+
+	I really appreciate all your help in getting…ready for opening night
+
+	It was a pleasure speaking with you on the phone last week.
+
+	It was indeed a pleasure meeting with you yesterday to discuss opportunity
+
+	We recently completed the…We found them to be professional, efficient
+
+	Whom it may concern,
+
+	I was really fascinated by
+
+	This letter offers my complete support of JH as he applies for a teaching position
+
+	============= REAR =============
+	We look forward to your early reply
+
+	Jane, thank you again for entrusting me with your most important business needs. We are honoured to serve you.
+
+	If you have any questions prior to the meeting, please let me know
+
+	Thank you for considering investment into this project to help our
+
+	Let’s make the most of this opportunity
+
+	Enjoy a safe and pleasant weekend
+
+	…, please add anything you feel is necessary to this thread.
+
+	…,Thank you for following up with team
+
+	we will follow up on this
+
+	Much appreciated
+
+	We will..and let you know the plan
+
+	Thank you for giving clarification
+
+	Keep up the great work
+
+	I will bring to attention to upper management about the request for ..
+
+	to bring out
+	mang ra
+
+	bring out the pie
+
+	Please keep watchful eye and read … daily.
+
+	Thank you & best wishes
+
+	Thank you for your time and consideration
+
+	I will follow up to …
+
+	Wait for your further reply
+
+	Pls kindly explain detailedly
+
+	Thank in advance
+
+	I’m very appreciative [danh gia, khen ngoi] of your assistance and looking forward to continuing to work together.
+
+	This enclosed … highlights my …experts and selected accomplishments. If you would like to discuss my … in detail, please
+
+	do not hesitate to contact me at…
+
+	Hoping for your kind response,
+
+	I remain very interested in …
+
+	Despite several obstacles along the way, the project was completed within the constraint of our deadlines and was … in record time.
+
+	We will be very grateful if you will find time to meet … and explore some…
+
+	By the end of the month, I will be here in Manila
+
+	to get in touch with you as soon as possible
+
+	We are sure you would like to order for these tables as well.
+
+	We look forward to your immediate reply.
+
+	Since these items are not in stock at present, we feel sorry that we are
+
+	unable to despatch these immediately. We, therefore, expect to execute your
+
+	order by 15th of August. By that time there would be an appreciable
+
+	improvement in supply. We hope you will bear with us till then.
+
+	Please take proper care in packaging the goods so that they may reach us in good condition.
+
+	We once again thank you for your order and perfect choice.
+
+	Also intimate me the date of despatch. I look forward to your immediate response and action.
+
+	I end of my time here
+
+	My last words
+
+	One last point, I want to make.
+
+	Let me repeat, I’m not favor of
+
+	I look forward to working with you toward a resolution of this matter
+
+	I welcome the opportunity to further discuss how …
+
+	I appreciate your taking the time to….
+
+	Sign below if you are in agreement with these terms
+
+	I respect what he has done and will do as a teacher. Thus, I recommend him highly
+
+	Thank you for heads up
+
+	head up: be the first or leading member of (a group) and excel
+
+	I welcome all suggestion and am very happy to see it
+
+	We will like to keep our lanes of communication with you
+
+	Have a wonderful day
